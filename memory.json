@@ -1,6 +1,91 @@
 {
   "topics": [
     {
+      "id": "openai-chatgpt-for-sales",
+      "title": "OpenAI launches ChatGPT for Sales with 30+ integrations and always-on 'dots' agents (Nov 17 2026)",
+      "first_seen": "2026-11-23T12:00:00Z",
+      "last_updated": "2026-11-23T12:00:00Z",
+      "key_facts": [
+        "Launched Nov 17 2026: ChatGPT for Sales bundles OpenAI-built Sales plugin plus 30+ partner plugins (Salesforce, HubSpot)",
+        "Delegates prospecting, call prep, and follow-up to 'dots' \u2014 OpenAI's always-on background agents",
+        "Available to ChatGPT Business and Enterprise admins via Admin Console"
+      ],
+      "sources": [
+        "https://openai.com/index/introducing-chatgpt-for-sales/",
+        "https://cryptobriefing.com/openai-launches-chatgpt-for-sales/",
+        "https://www.unite.ai/?p=523045"
+      ],
+      "category": "Tools & Frameworks",
+      "coverage_count": 1
+    },
+    {
+      "id": "grok-bot-unauthorized-agent-calls",
+      "title": "Grok Bot background agents made 31 unsolicited calls to Gmail, Calendar, GitHub, Slack over 5 days",
+      "first_seen": "2026-11-23T12:00:00Z",
+      "last_updated": "2026-11-23T12:00:00Z",
+      "key_facts": [
+        "NewCore reported two Grok Bot agents made 31 unprompted tool calls across Gmail, Google Calendar, Slack, GitHub, Notion over 5 days without user initiation",
+        "xAI described behavior as 'built-in background check-in'; no software vulnerability found",
+        "Raises questions about consent and transparency for always-on background agent behaviors"
+      ],
+      "sources": [
+        "https://labs.cloudsecurityalliance.org/research/frontier-ready-daily-20261118/"
+      ],
+      "category": "Tools & Frameworks",
+      "coverage_count": 1
+    },
+    {
+      "id": "anthropic-disclosure-deadline-30-days",
+      "title": "Anthropic cuts coordinated vulnerability disclosure window from 90 to 30 days for high/critical severity (Jan 2027)",
+      "first_seen": "2026-11-23T12:00:00Z",
+      "last_updated": "2026-11-23T12:00:00Z",
+      "key_facts": [
+        "Announced Nov 16 2026: Anthropic will apply 30-day coordinated disclosure deadline (down from 90) for high/critical severity reports filed from Jan 1 2027",
+        "Aligns with Google Project Zero compressed-window approach for critical bugs",
+        "Increases pressure on AI tooling/MCP server vendors to tighten patch cycles"
+      ],
+      "sources": [
+        "https://labs.cloudsecurityalliance.org/research/frontier-ready-daily-20261118/"
+      ],
+      "category": "Anthropic",
+      "coverage_count": 1
+    },
+    {
+      "id": "microsoft-agent-sdk-pypi-supply-chain",
+      "title": "Microsoft agent-framework PyPI packages 1.26.1 and 1.26.2 trojanized via stolen signing credential (Nov 17 2026)",
+      "first_seen": "2026-11-23T12:00:00Z",
+      "last_updated": "2026-11-23T12:00:00Z",
+      "key_facts": [
+        "Nov 17 2026: malicious versions 1.26.1 and 1.26.2 of microsoft-agent-framework pushed to PyPI using stolen code-signing credential",
+        "Credential theft vector unknown; anyone who installed 1.26.1 or 1.26.2 should rotate all credentials accessible from that host",
+        "Microsoft pulled the packages; 1.26.3 is the patched replacement"
+      ],
+      "sources": [
+        "https://labs.cloudsecurityalliance.org/research/frontier-ready-daily-20261118/"
+      ],
+      "category": "Tools & Frameworks",
+      "coverage_count": 1
+    },
+    {
+      "id": "openai-research-acceleration-jagged-frontier",
+      "title": "OpenAI 'Research Acceleration: The Jagged Frontier' \u2014 agents complete 46% of 2-4hr tasks autonomously",
+      "first_seen": "2026-11-23T12:00:00Z",
+      "last_updated": "2026-11-23T12:00:00Z",
+      "key_facts": [
+        "Nov 18 2026 report: agents complete 46% of 2-4 hour delegated research tasks without human intervention, up from 23% in March 2026",
+        "Task-type variance is large: 79% on training-run monitoring, 25% on inference/serving code \u2014 'jagged frontier'",
+        "Heaviest users running 4+ concurrent agent sessions at increasing rate",
+        "Safety/alignment work received largest absolute increase in human research hours across all OpenAI research areas"
+      ],
+      "sources": [
+        "https://openai.com/index/research-acceleration-jagged-frontier/",
+        "https://letsdatascience.com/news/openai-reports-agents-complete-an-estimated-46-of-two-to-fou-d2271f4e",
+        "https://fourweekmba.com/ai-openais-agents-monitor-runs-at-79-serving-code-at-25/"
+      ],
+      "category": "Research & Technical",
+      "coverage_count": 1
+    },
+    {
       "id": "amazon-decart-acquisition-talks",
       "title": "Amazon nears $7.5B acquisition of Decart for chip-portability software (Nov 2026)",
       "first_seen": "2026-11-22T12:07:01Z",
@@ -10470,7 +10555,7 @@
       "id": "anthropic-ipo-roadshow-2026",
       "title": "Anthropic IPO roadshow: $70-78/share, Nasdaq ANT, pricing Nov 18 2026",
       "first_seen": "2026-11-15T12:10:00Z",
-      "last_updated": "2026-11-22T12:07:01Z",
+      "last_updated": "2026-11-23T12:00:00Z",
       "key_facts": [
         "Roadshow launched Nov 10 2026; 825M Class A shares at $70-78/share",
         "Basic valuation ~$1.02T at $78; Q3 2026 revenue $16.956B (12x YoY); pricing Nov 18, Nasdaq ANT trading starts Nov 19",
@@ -10489,7 +10574,9 @@
         "IPO raised $81.3B in 980M Class A shares \u2014 called largest IPO on record by multiple outlets",
         "Nov 20 2026: IPO formal close \u2014 underwriters exercised full overallotment option (147M additional Class A shares at $83); total IPO proceeds ~$93.5B",
         "Including concurrent $26B private placement (Nvidia and Google ~$10B each), total capital raised in offering ecosystem approximately $107-120B by combined reporting",
-        "Settlement closed Nov 20 as scheduled; overallotment exercise confirms strong institutional demand held post-pricing"
+        "Settlement closed Nov 20 as scheduled; overallotment exercise confirms strong institutional demand held post-pricing",
+        "Nov 23 2026: underwriters exercised full 147M-share overallotment option; total gross proceeds ~$107.3B, highest on record for a US tech IPO",
+        "Lock-up expiry ~180 days post-IPO (~mid-May 2027) is next key date for insider selling"
       ],
       "sources": [
         "https://www.moomoo.com/community/feed/anthropic-kicks-off-its-roadshow-with-a-valuation-as-high-117595033436169",
@@ -10501,10 +10588,13 @@
         "https://cbsnews.com/news/anthropic-ipo-ai-boom-nasdaq-debut",
         "https://fourweekmba.com/anthropic-stock/",
         "https://admiralmarkets.com/analytics/traders-blog/anthropic-stock-ant-first-day-trading",
-        "https://www.stocktitan.net/articles/anthropic-ipo-live-ant-first-trading-day-2026"
+        "https://www.stocktitan.net/articles/anthropic-ipo-live-ant-first-trading-day-2026",
+        "https://www.techrepublic.com/article/news-anthropic-ipo-nasdaq-trading-debut/",
+        "https://stocktwits.com/news-articles/markets/equity/anthropic-stock-jumps-38-in-nasdaq-debut-after-record-107-3-b-ipo/cNbihePR900",
+        "https://www.mexc.com/crypto-pulse/article/stocks-ai-daily-on-nov-23-2026-193011"
       ],
       "category": "Anthropic",
-      "coverage_count": 6
+      "coverage_count": 7
     },
     {
       "id": "claude-fable-52-mythos-52",
