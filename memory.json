@@ -1,6 +1,27 @@
 {
   "topics": [
     {
+      "id": "alphagenome-2-deepmind",
+      "title": "Google DeepMind AlphaGenome 2: cell-specific DNA variant prediction, 2x causal-variant detection (Nov 11 2026)",
+      "first_seen": "2026-11-26T12:00:00Z",
+      "last_updated": "2026-11-26T12:00:00Z",
+      "key_facts": [
+        "Released Nov 11 2026; upgrades AlphaGenome Atlas (Sept 2026) from tissue-averaged to per-cell-type-and-state predictions",
+        "Trained on >100M single-cell profiles across 68 tissues",
+        "TenK10K benchmark (28 immune cell types): causal-variant detection 16% -> 30%; directional accuracy 23% -> 43% vs original model fine-tuned on single-cell data",
+        "Example: pinpointed DNA variant that selectively elevates ETS2 activity in gut macrophages \u2014 an IBD mechanism tissue-average models missed",
+        "Benchmark figures from DeepMind preprint only; no independent evaluation published yet; not approved for clinical/diagnostic use",
+        "Access: free for non-commercial research via AlphaGenome API; commercial research in private preview"
+      ],
+      "sources": [
+        "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+        "https://interestingengineering.com/ai-robotics/deepmind-alphagenome-2-causal-dna-variants",
+        "https://aiweekly.co/alerts/deepminds-alphagenome-2-reads-dna-cell-type-by-cell-type"
+      ],
+      "category": "Research & Technical",
+      "coverage_count": 1
+    },
+    {
       "id": "openai-chatgpt-for-sales",
       "title": "OpenAI launches ChatGPT for Sales with 30+ integrations and always-on 'dots' agents (Nov 17 2026)",
       "first_seen": "2026-11-23T12:00:00Z",
@@ -9526,7 +9547,7 @@
       "id": "mcp-tasks-elicitations-claude-code-cli",
       "title": "MCP Tasks and Elicitations land in Claude Code CLI (Oct 23 2026, narrow rollout)",
       "first_seen": "2026-10-25T12:05:48Z",
-      "last_updated": "2026-11-25T12:07:49Z",
+      "last_updated": "2026-11-26T12:00:00Z",
       "key_facts": [
         "MCP Tasks: long-running tool calls return a durable handle immediately and continue in background; callers poll or subscribe rather than blocking",
         "MCP Elicitations: MCP servers can pause mid-execution to request user input, then resume \u2014 enabling human-in-the-loop workflows inside the MCP protocol",
@@ -9534,16 +9555,21 @@
         "First confirmed Claude surface to implement MCP Tasks (added as experimental in 2026-07-28 spec RC)",
         "Nov 24 2026: Skills over MCP enters public beta \u2014 MCP servers can now ship installable skills directly to Claude users",
         "Nov 24 2026: MCP Tasks and Elicitation graduate from experimental to GA",
-        "File Uploads capability for MCP servers rolling out soon (announced alongside Skills/Tasks GA)"
+        "File Uploads capability for MCP servers rolling out soon (announced alongside Skills/Tasks GA)",
+        "Claude Code 2.1.332 (Nov 25 2026): beta support for MCP servers to bundle their own skills; server-bundled skills appear in slash menu as server:skill (distinct namespace from built-in skills)",
+        "PreSkillShellCommand hook (2.1.332): fires before any shell invocation inside a skill, lets you inspect or block the command; first hook scoped specifically to skill-initiated shell calls",
+        "Skills auto-update server-side; users need v2.1.331+ for Skills over MCP, 2.1.332 for server-bundled skills specifically"
       ],
       "sources": [
         "https://forkast.news/claude-ships-mcp-tasks-and-elicitations-in-claude-code-durable-agent-workflows-narrow-launch/",
         "https://code.claude.com/docs/en/changelog",
         "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-        "https://aicatchup.com/news/claude-code-mcp-tasks-public-beta"
+        "https://aicatchup.com/news/claude-code-mcp-tasks-public-beta",
+        "https://venturebeat.com/technology/mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when-they-connect-one",
+        "https://dev.to/raxxostudios/claude-code-21332-lets-mcp-servers-ship-their-own-skills-26gg"
       ],
       "category": "Tools & Frameworks",
-      "coverage_count": 2
+      "coverage_count": 3
     },
     {
       "id": "replit-anthropic-openai-switch-2026",
@@ -10747,21 +10773,27 @@
       "id": "us-bis-ai-chip-overseas-controls-nov-2026",
       "title": "US BIS interim final rule: AI chip export controls extended to overseas data-center remote access (Nov 2026)",
       "first_seen": "2026-11-18T12:07:48Z",
-      "last_updated": "2026-11-18T12:07:48Z",
+      "last_updated": "2026-11-26T12:00:00Z",
       "key_facts": [
         "BIS issued interim final rule ~Nov 15-16 2026 applying AI chip export controls to remote compute access via overseas data centers",
         "Threshold: data centers above 12M aggregate total processing performance (TPP); applies to companies in Singapore, Thailand, Malaysia, Indonesia, Brazil",
         "Existing remote-access arrangements have 90-day compliance window; exporters must run know-your-customer checks on ownership chains",
-        "Commerce cited 2018 Export Control Reform Act authority; issued without prior notice-and-comment"
+        "Commerce cited 2018 Export Control Reform Act authority; issued without prior notice-and-comment",
+        "Generative AI systems explicitly do NOT qualify for the commercial-recommendations carve-out \u2014 only narrow content/product recommendation engines qualify",
+        "Rule removes ECCN 4E091 (AI model weights) from Commerce Control List \u2014 decontrols model weight exports while tightening compute access",
+        "5-country licensing scope: rule names five routing countries through which restricted compute access must be licensed (not just Singapore/Thailand from early coverage)"
       ],
       "sources": [
         "https://www.wunc.org/2026-11-16/u-s-tightens-controls-on-remote-access-to-ai-technology-amid-nvidia-fallout",
         "https://www.scmp.com/tech/article/3374639/us-tightens-ai-chip-export-curbs-close-chinas-overseas-data-centre-loophole",
         "https://btw.media/en/us-closes-nvidia-ai-chip-overseas-loophole",
-        "https://cyberscoop.com/commerce-ai-chip-export-restrictions/"
+        "https://cyberscoop.com/commerce-ai-chip-export-restrictions/",
+        "https://www.csis.org/analysis/new-export-controls-remote-access-implications-industry-and-competition-china",
+        "https://www.techrepublic.com/article/news-us-ai-chip-cloud-access-restrictions/",
+        "https://fourweekmba.com/ai-us-rule-curbs-remote-access-to-ai-chips-adds-5-countries/"
       ],
       "category": "Wildcard",
-      "coverage_count": 1
+      "coverage_count": 2
     },
     {
       "id": "claude-code-2-1-327",
