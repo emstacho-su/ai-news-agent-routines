@@ -1,6 +1,26 @@
 {
   "topics": [
     {
+      "id": "anthropic-messages-api-rust",
+      "title": "Anthropic Messages API migrated to Rust with Claude \u2014 70% less CPU, 80% less memory, 20% faster TTFT (Nov 25 2026)",
+      "first_seen": "2026-11-27T12:05:34Z",
+      "last_updated": "2026-11-27T12:05:34Z",
+      "key_facts": [
+        "Full Python\u2192Rust rewrite of Messages API; partial parser-only port yielded only 8-10% CPU savings; full rewrite needed to eliminate per-token Python/Rust boundary crossings",
+        "Results: ~70% less CPU per request (measured in one region), >80% less memory, ~20% faster median TTFT",
+        "Claude wrote most of the merged production code; first version of core request path in ~1 week; engineers spent months on shadow-traffic validation running Python as reference",
+        "Cutover reported in September 2026; disclosed publicly via Latent Space podcast (October) and Anthropic engineering post titled Migrating our Messages API to Rust",
+        "Authored by Katelyn Lesse team; CPU figure sourced from one region \u2014 global average may differ"
+      ],
+      "sources": [
+        "https://www.techrepublic.com/article/news-anthropic-claude-messages-api-rust-migration/",
+        "https://dev.to/max_quimby/anthropics-agents-rewrote-its-messages-api-in-rust-kd2",
+        "https://news.lavx.hu/article/how-katelyn-lesse-s-team-rebuilt-anthropic-s-claude-messages-api-in-rust"
+      ],
+      "category": "Anthropic",
+      "coverage_count": 1
+    },
+    {
       "id": "alphagenome-2-deepmind",
       "title": "Google DeepMind AlphaGenome 2: cell-specific DNA variant prediction, 2x causal-variant detection (Nov 11 2026)",
       "first_seen": "2026-11-26T12:00:00Z",
@@ -7849,19 +7869,24 @@
       "id": "anthropic-riemann-zeta-67pct",
       "title": "Claude research model improves Riemann zeta bound from 41.6% to 67.2%",
       "first_seen": "2026-09-27T12:00:00Z",
-      "last_updated": "2026-09-27T12:00:00Z",
+      "last_updated": "2026-11-27T12:05:34Z",
       "key_facts": [
         "Unreleased research Claude improved the lower bound for zeros of Riemann zeta function satisfying RH from 41.6% to 67.2% \u2014 previous record stood for decades",
         "~60 coordinated subagents, ~2,400 shell commands, ~1.5 days of runtime; also produced a formally verifiable Lean proof",
-        "Validated by Anthropic mathematicians and external experts Brian Conrey and Dan Goldston; techniques not expected to resolve full RH"
+        "Validated by Anthropic mathematicians and external experts Brian Conrey and Dan Goldston; techniques not expected to resolve full RH",
+        "Nov 2026: Levent Alp\u00f6ge released formal Lean proof of full Riemann hypothesis and generalization to Dirichlet L-functions using unreleased Claude model",
+        "Nov 21 2026: Lean FRO + Mathlib Initiative issued joint statement of full confidence; independently recompiled against Lean kernel with 3 standard axioms only",
+        "Proof size reduced from ~17M Lean LoC to ~300K LoC; no complete human-readable proof published yet \u2014 human mathematical vetting pending"
       ],
       "sources": [
-        "https://www.anthropic.com/research/riemann-zeta",
+        "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/",
+        "https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai",
         "https://www.analyticsinsight.net/news/claude-raises-riemann-zeta-bound-to-672-marking-an-ai-math-breakthrough",
-        "https://x.com/AnthropicAI/status/2086867246073401655"
+        "https://x.com/AnthropicAI/status/2086867246073401655",
+        "https://www.anthropic.com/research/riemann-zeta"
       ],
       "category": "Anthropic",
-      "coverage_count": 1
+      "coverage_count": 2
     },
     {
       "id": "claude-plugin-directory-portal",
@@ -9492,20 +9517,28 @@
       "id": "storm-0940-artex-microsoft-oct-2026",
       "title": "Storm-0940 uses ARTEX open-source AI pentest framework to compromise 2,250+ Microsoft 365 tenants (Oct 2026)",
       "first_seen": "2026-10-23T12:05:40Z",
-      "last_updated": "2026-10-23T12:05:40Z",
+      "last_updated": "2026-11-27T12:05:34Z",
       "key_facts": [
         "China-state-aligned Storm-0940 used open-source ARTEX AI pentest framework starting Sep 2026",
         "ARTEX can plug in any AI model to automate recon and data exfiltration; publicly available",
         "2,250+ Microsoft 365 tenants reached at 2,900 sign-in attempts/minute via ConnectWise supply-chain compromise",
         "Privileged cloud persistence achieved in successful cases; secondary reports claim <3 hours initial access to privilege (unverified)",
-        "Sectors targeted: aerospace, defense, energy, financial services, government, semiconductors; Microsoft disclosure Oct 21 2026"
+        "Sectors targeted: aerospace, defense, energy, financial services, government, semiconductors; Microsoft disclosure Oct 21 2026",
+        "CrowdStrike Nov 2026: VAPOR PANDA (second China-linked threat actor) used ARTEX against 200+ orgs worldwide in <2 weeks starting Oct 17; ~67K South Korean financial data records exposed",
+        "FBI issued Nov 2026 warning: ARTEX in active use by both criminal and state-linked groups",
+        "Cisco Talos Nov 13 2026 advisory lists ARTEX among observed AI-enabled pentest frameworks in the wild",
+        "Researchers found 1,600+ publicly exposed ARTEX console instances in early November despite original repo removal in early October",
+        "Commercial forks (ScopeWeaver, ARTEX PRO) and archived copies keep it accessible post-takedown"
       ],
       "sources": [
-        "https://fourweekmba.com/ai-microsoft-discloses-ai-run-attack-that-reached-2250-tenants/",
-        "https://cyberscoop.com/?p=91224"
+        "https://cyberscoop.com/?p=91224",
+        "https://bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs",
+        "https://darkreading.com/cyberattacks-data-breaches/artex-ai-pen-test-tool-hackers-weapon",
+        "https://www.picussecurity.com/resource/blog/artex-in-the-wild-how-threat-actors-weaponize-an-ai-pentesting-agent",
+        "https://fourweekmba.com/ai-microsoft-discloses-ai-run-attack-that-reached-2250-tenants/"
       ],
       "category": "Research & Technical",
-      "coverage_count": 1
+      "coverage_count": 2
     },
     {
       "id": "1password-for-agents",
@@ -10773,7 +10806,7 @@
       "id": "us-bis-ai-chip-overseas-controls-nov-2026",
       "title": "US BIS interim final rule: AI chip export controls extended to overseas data-center remote access (Nov 2026)",
       "first_seen": "2026-11-18T12:07:48Z",
-      "last_updated": "2026-11-26T12:00:00Z",
+      "last_updated": "2026-11-27T12:05:34Z",
       "key_facts": [
         "BIS issued interim final rule ~Nov 15-16 2026 applying AI chip export controls to remote compute access via overseas data centers",
         "Threshold: data centers above 12M aggregate total processing performance (TPP); applies to companies in Singapore, Thailand, Malaysia, Indonesia, Brazil",
@@ -10781,19 +10814,24 @@
         "Commerce cited 2018 Export Control Reform Act authority; issued without prior notice-and-comment",
         "Generative AI systems explicitly do NOT qualify for the commercial-recommendations carve-out \u2014 only narrow content/product recommendation engines qualify",
         "Rule removes ECCN 4E091 (AI model weights) from Commerce Control List \u2014 decontrols model weight exports while tightening compute access",
-        "5-country licensing scope: rule names five routing countries through which restricted compute access must be licensed (not just Singapore/Thailand from early coverage)"
+        "5-country licensing scope: rule names five routing countries through which restricted compute access must be licensed (not just Singapore/Thailand from early coverage)",
+        "Nov 26 2026 (FT): Nvidia told partners incl. Dell and Supermicro to halt AI server shipments to Malaysia, Singapore, Thailand, Indonesia while auditing compliance with new Nov-19 controls",
+        "At least two server partners notified buyers orders cannot ship; halt scope (US-HQ customers exempt?) and duration unclear",
+        "Nikkei Asia reported on Nov 21 that at least two Nvidia server partners had already suspended some shipments before the FT piece"
       ],
       "sources": [
         "https://www.wunc.org/2026-11-16/u-s-tightens-controls-on-remote-access-to-ai-technology-amid-nvidia-fallout",
-        "https://www.scmp.com/tech/article/3374639/us-tightens-ai-chip-export-curbs-close-chinas-overseas-data-centre-loophole",
-        "https://btw.media/en/us-closes-nvidia-ai-chip-overseas-loophole",
-        "https://cyberscoop.com/commerce-ai-chip-export-restrictions/",
-        "https://www.csis.org/analysis/new-export-controls-remote-access-implications-industry-and-competition-china",
+        "https://fourweekmba.com/ai-us-rule-curbs-remote-access-to-ai-chips-adds-5-countries/",
         "https://www.techrepublic.com/article/news-us-ai-chip-cloud-access-restrictions/",
-        "https://fourweekmba.com/ai-us-rule-curbs-remote-access-to-ai-chips-adds-5-countries/"
+        "https://www.scmp.com/tech/article/3374639/us-tightens-ai-chip-export-curbs-close-chinas-overseas-data-centre-loophole",
+        "https://cyberscoop.com/commerce-ai-chip-export-restrictions/",
+        "https://www.business-standard.com/world-news/nvidia-halts-shipments-of-ai-servers-to-four-southeast-asian-countries-126112601562_1.html",
+        "https://btw.media/en/us-closes-nvidia-ai-chip-overseas-loophole",
+        "https://www.csis.org/analysis/new-export-controls-remote-access-implications-industry-and-competition-china",
+        "https://thenextweb.com/news/nvidia-halts-server-shipments-southeast-asia"
       ],
       "category": "Wildcard",
-      "coverage_count": 2
+      "coverage_count": 3
     },
     {
       "id": "claude-code-2-1-327",
