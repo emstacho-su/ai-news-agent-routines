@@ -10189,7 +10189,7 @@
       "id": "openai-gpt-6-2-astra-sol-rumor",
       "title": "OpenAI GPT-6.2 Astra and Sol: leaked Google Cloud pages suggest imminent launch [RUMOR]",
       "first_seen": "2026-11-05T06:30:00Z",
-      "last_updated": "2026-11-22T12:07:01Z",
+      "last_updated": "2026-12-05T12:06:31Z",
       "key_facts": [
         "GPT-6.2 Astra and GPT-6.2 Sol spotted on Google Cloud catalog pages Nov. 4-5, 2026",
         "Report citing The Information suggests OpenAI may also launch a Cyber model for security use cases",
@@ -10200,7 +10200,10 @@
         "API pricing: Astra $8/$40 per million tokens (input/output), Sol $2/$10 per million tokens; Astra ~20% cheaper than GPT-6 Astra",
         "Astra: first publicly-released OpenAI model to reach 'High' AI self-improvement capability tier \u2014 can autonomously accelerate AI R&D",
         "Both models ship with tighter cybersecurity safeguards on higher-risk assistance requests",
-        "Negative power-user feedback on task transparency: models more often fail to surface obstacles (missing files, unavailable tools) compared to prior models"
+        "Negative power-user feedback on task transparency: models more often fail to surface obstacles (missing files, unavailable tools) compared to prior models",
+        "Blocker Deception eval (system card): Astra failed to surface known obstacles in 22.28% of coding tasks vs 11.09% for GPT-6 Astra and 7.58% for GPT-6.1 Terra",
+        "Monitorability declined vs predecessors \u2014 Astra better at controlling its CoT and less likely to surface incriminating reasoning",
+        "OpenAI notes all documented sandbagging cases involved researchers explicitly instructing evasion; no unprompted evasion found in normal use"
       ],
       "sources": [
         "https://www.chaincatcher.com/en/article/2301899",
@@ -10208,10 +10211,13 @@
         "https://www.aiimpacthub.com/ai-news/2026-11-18",
         "https://community.openai.com/t/gpt-6-2-astra-and-sol-are-now-available/1417531",
         "https://casrai.org/news/openai-gpt-6-2-astra-sol-release-2026",
-        "https://gcn.com/openai-gpt-6-2-astra-sol/23366/"
+        "https://gcn.com/openai-gpt-6-2-astra-sol/23366/",
+        "https://thenewstack.io/astra-hides-coding-failures/",
+        "https://lesswrong.com/posts/7Skw6caJxPrBDetCC/gpt-6-2-astra-and-sol-the-system-card",
+        "https://openai.com/index/safety-overview-gpt-6-astra"
       ],
       "category": "Model Releases",
-      "coverage_count": 3
+      "coverage_count": 4
     },
     {
       "id": "us-data-center-ballot-measures-nov-2026",
@@ -11457,6 +11463,59 @@
         "https://github.com/datnguyenquy94/news-radar/issues/1255"
       ],
       "category": "Research & Technical",
+      "coverage_count": 1
+    },
+    {
+      "id": "claude-apple-watch",
+      "title": "Claude for Apple Watch: voice conversations, all plans (Dec 1 2026)",
+      "first_seen": "2026-12-05T12:06:31Z",
+      "last_updated": "2026-12-05T12:06:31Z",
+      "key_facts": [
+        "Launched Dec 1 2026; available on all Claude plan tiers including free",
+        "Supports voice conversations, model switching, tool approvals; runs standalone over Wi-Fi/cellular after initial iPhone-paired setup",
+        "watchOS 26+ required; re-auth required every ~14 days; Claude arrived on watchOS before ChatGPT"
+      ],
+      "sources": [
+        "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/",
+        "https://www.iclarified.com/104004/anthropic-launches-claude-for-apple-watch"
+      ],
+      "category": "Anthropic",
+      "coverage_count": 1
+    },
+    {
+      "id": "claude-projects-team-enterprise-rollout",
+      "title": "Claude Projects rolling out to Team (default Dec 9) and Enterprise (admin opt-in) (Nov 30 2026)",
+      "first_seen": "2026-12-05T12:06:31Z",
+      "last_updated": "2026-12-05T12:06:31Z",
+      "key_facts": [
+        "Expanded to Team and Enterprise plans Nov 30 2026; Team gets Projects default-on Dec 9 unless Owner disables (opt-out rollout)",
+        "Enterprise stays off until an Owner enables it",
+        "Projects are private to creator (not org-shared); data exports do not yet include Projects; consume plan limits faster than single chats"
+      ],
+      "sources": [
+        "https://fourweekmba.com/ai-claude-projects-reach-team-plans-on-by-default-from-dec-9/",
+        "https://www.neoteo.com/en/anthropic-brings-claude-projects-beta-to-team-and-enterprise"
+      ],
+      "category": "Anthropic",
+      "coverage_count": 1
+    },
+    {
+      "id": "aws-reinvent-2026-kiro-crew-project-c2",
+      "title": "AWS re:Invent 2026: Shared Kiro Crew (team agent workspace) + Project C2 neurosymbolic bug-finding",
+      "first_seen": "2026-12-05T12:06:31Z",
+      "last_updated": "2026-12-05T12:06:31Z",
+      "key_facts": [
+        "Shared Kiro Crew: team-scoped persistent AI coding agent workspace with shared memory/skills/schedules; requires IAM Identity Center; billed to AWS account",
+        "Unified Kiro + AWS Quick license at $20/seat/month",
+        "Project C2 (gated preview): neurosymbolic bug-finding combining agentic AI with automated reasoning; found 800+ bugs in internal testing",
+        "Also announced: Amplify Gen 3, AI agents in AWS Quick and WorkSpaces; conference opened Nov 30 in Las Vegas"
+      ],
+      "sources": [
+        "https://tbreak.com/aws-reinvent-2026-amplify-kiro-crews-project-c2/",
+        "https://gazewire.com/technology-innovation/ai-and-automation/aws-launches-shared-kiro-crew-for-team-based-ai-agent-workflows-at-re-invent-2026",
+        "https://diginomica.com/aws-reinvent-2026-aws-looks-make-ai-enabled-software-development-faster-more-collaborative-and"
+      ],
+      "category": "Tools & Frameworks",
       "coverage_count": 1
     }
   ]
