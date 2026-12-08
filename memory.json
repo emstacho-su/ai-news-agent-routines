@@ -10755,7 +10755,7 @@
       "id": "anthropic-ipo-roadshow-2026",
       "title": "Anthropic IPO roadshow: $70-78/share, Nasdaq ANT, pricing Nov 18 2026",
       "first_seen": "2026-11-15T12:10:00Z",
-      "last_updated": "2026-12-04T12:05:41Z",
+      "last_updated": "2026-12-08T12:06:03Z",
       "key_facts": [
         "Roadshow launched Nov 10 2026; 825M Class A shares at $70-78/share",
         "Basic valuation ~$1.02T at $78; Q3 2026 revenue $16.956B (12x YoY); pricing Nov 18, Nasdaq ANT trading starts Nov 19",
@@ -10803,7 +10803,7 @@
         "https://globenewswire.com/news-release/2026/12/04/3415341/6948/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html"
       ],
       "category": "Anthropic",
-      "coverage_count": 10
+      "coverage_count": 11
     },
     {
       "id": "claude-fable-52-mythos-52",
@@ -11704,6 +11704,96 @@
         "https://fourweekmba.com/ai-cognition-raises-3b-at-a-78b-valuation-3x-its-may-mark/",
         "https://letsdatascience.com/news/cognition-raises-3-billion-at-78-billion-valuation-1d962835",
         "https://techcrunch.com/?p=3161658"
+      ],
+      "category": "Wildcard",
+      "coverage_count": 1
+    },
+    {
+      "id": "claude-sonnet-4-6-deprecation",
+      "title": "Claude Sonnet 4.6 leaves model selector Dec 8 2026 (Claude Code Dec 17)",
+      "first_seen": "2026-12-08T12:06:03Z",
+      "last_updated": "2026-12-08T12:06:03Z",
+      "key_facts": [
+        "Removed from claude.ai model selector Dec 8 2026 on Free/Pro/Max/Ultra; Sonnet 5.5 is replacement",
+        "Removed from Claude Code model list Dec 17 2026 on Pro/Max/Ultra; Team/Enterprise and API unaffected",
+        "Existing sessions pinned to 4.6 may not auto-switch \u2014 manual /model update required"
+      ],
+      "sources": [
+        "https://claude.com/changelog/claude-sonnet-4-6-leaves-the-model-selector",
+        "https://support.claude.com/en/articles/18537562-claude-sonnet-4-6-is-leaving-the-model-selector"
+      ],
+      "category": "Anthropic",
+      "coverage_count": 1
+    },
+    {
+      "id": "claude-design-site-closure",
+      "title": "Claude Design standalone site (claude.ai/design) closes December 14 2026",
+      "first_seen": "2026-12-08T12:06:03Z",
+      "last_updated": "2026-12-08T12:06:03Z",
+      "key_facts": [
+        "Standalone claude.ai/design site closes Dec 14 2026; feature continues as artifact type inside Claude",
+        "Chat history and comments do NOT auto-migrate; deleted at closure unless manually moved",
+        "Users must use 'Move to Claude' per project or download ZIP before Dec 14"
+      ],
+      "sources": [
+        "https://claude.com/changelog/claude-design-has-moved-into-claude",
+        "https://tygartmedia.com/claude-design-standalone-closes-december-14-migration/"
+      ],
+      "category": "Anthropic",
+      "coverage_count": 1
+    },
+    {
+      "id": "deepmind-lean-28k-formalizations",
+      "title": "Google DeepMind Formal Papers: ~28K AI-generated Lean 4 formalizations of CS/math papers (Dec 2026)",
+      "first_seen": "2026-12-08T12:06:03Z",
+      "last_updated": "2026-12-08T12:06:03Z",
+      "key_facts": [
+        "~27,940 AI-generated Lean 4 formalizations released Dec 2-4 2026 via GitHub (Formal Papers repo)",
+        "Attributed to Gemini 4 in per-entry metadata; no accompanying blog post or paper",
+        "AI-reviewed only; README warns proofs can diverge from original math even if they Lean-check",
+        "Per-year repositories + shared PaperLib; human paper authors were not contacted"
+      ],
+      "sources": [
+        "https://dealroom.co/news/179197-deepmind-quietly-releases-25-000-ai-formalised-maths-papers-in-lean-4/",
+        "https://fourweekmba.com/ai-deepminds-ai-turned-27940-papers-into-checked-lean-code/",
+        "https://aiweekly.co/alerts/deepmind-opens-ai-generated-lean-4-paper-formalizations-repo"
+      ],
+      "category": "Research & Technical",
+      "coverage_count": 1
+    },
+    {
+      "id": "tencent-hy4-hym140",
+      "title": "Tencent Hy4 + HyProver: 65/140 open math problems on HYM140 benchmark (Dec 2026)",
+      "first_seen": "2026-12-08T12:06:03Z",
+      "last_updated": "2026-12-08T12:06:03Z",
+      "key_facts": [
+        "Hy4 alone: 52/140 problems on HYM140 (140 open math problems with no known public answer)",
+        "Hy4 + HyProver agentic workflow: 65/140 total; headline result is a 1961 geometric tomography problem",
+        "Verification via GPT-6 Astra + human expert review \u2014 not formal Lean proofs",
+        "All 416 reasoning traces (failures included) published at Tencent-Hunyuan/Hyra-results on GitHub",
+        "Hy4 still trails OpenAI best model by 30+ points on HYM140 by Tencent's own count"
+      ],
+      "sources": [
+        "https://officechai.com/ai/chinas-tencent-says-its-open-hy4-model-has-solved-a-65-year-old-geometry-problem/",
+        "https://ai-tldr.dev/releases/tencent-hy4-hym140-open-math/",
+        "https://aiera.blog/tencent-hy4-hyprover-math-problems/"
+      ],
+      "category": "Research & Technical",
+      "coverage_count": 1
+    },
+    {
+      "id": "ny-raise-act-jan-2027",
+      "title": "NY RAISE Act effective January 1 2027: frontier AI developer safety obligations",
+      "first_seen": "2026-12-08T12:06:03Z",
+      "last_updated": "2026-12-08T12:06:03Z",
+      "key_facts": [
+        "RAISE Act (Responsible AI Safety and Education Act) effective Jan 1 2027 in New York State",
+        "Requires frontier AI developers to: register with DFS oversight office, publish risk management docs, report safety incidents, retain test results",
+        "Amended version (2026) aligns closer to California's law; DOJ may challenge under interstate commerce clause"
+      ],
+      "sources": [
+        "https://news.bloomberglaw.com/litigation/new-yorks-raise-act-is-the-blueprint-for-ai-regulation-to-come",
+        "https://www.mofo.com/resources/insights/260105-new-york-enacts-the-raise-act-regulating-frontier-ai-models"
       ],
       "category": "Wildcard",
       "coverage_count": 1
