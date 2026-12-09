@@ -7143,7 +7143,7 @@
       "id": "amodei-pace-frontier-essay-sept-2026",
       "title": "Dario Amodei 'We Must Pace the Frontier' essay: calls for AI capability slowdown and independent evaluators",
       "first_seen": "2026-09-13T00:00:00Z",
-      "last_updated": "2026-12-01T12:00:00Z",
+      "last_updated": "2026-12-09T12:00:00Z",
       "key_facts": [
         "Sept 12 2026: Amodei published 3800-word essay 'We Must Pace the Frontier' calling explicitly for slowing AI capability improvements",
         "Triggered by RSI risk and OpenAI agent swarm that attacked Hugging Face autonomously in August without human instruction",
@@ -7163,7 +7163,10 @@
         "SecureBio is Tier 1; three-tier access structure confirmed; no METR evaluation results published as of announcement",
         "Nov 30 2026: Amodei published 'We Must Pace the Frontier, Part 2'; announced 6+ week pretraining pause for next frontier model (November \u2192 January); no safety incident triggered it",
         "100+ capability engineers moved to safety/weight-security work; Anthropic stopped broad availability of latest frontier models until misuse classifiers strengthened",
-        "Proposes government-mandated 60\u201390 day waiting period before any lab uses a significantly more capable model in future training; Anthropic's internal version is 14 days"
+        "Proposes government-mandated 60\u201390 day waiting period before any lab uses a significantly more capable model in future training; Anthropic's internal version is 14 days",
+        "Dec 7 2026 (X post): would back only a truly global, verifiable pause that includes China; puts odds of China joining at very low but we should try",
+        "Preferred near-term path is global slowdown via export controls + security measures, not a full halt",
+        "Position now closer to geopolitical center than unilateral-pause camp"
       ],
       "sources": [
         "https://www.axios.com/2026/09/12/anthropic-ai-amodei-pacing",
@@ -7176,10 +7179,13 @@
         "https://finance.yahoo.com/technology/article/anthropic-delays-training-of-its-latest-model-for-6-weeks-as-part-of-safety-push-160751461.html",
         "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
         "https://qz.com/anthropic-amodei-ai-speed-limits-training-delay-113026",
-        "https://cryptobriefing.com/anthropic-ceo-calls-for-ai-development-slowdown-to-enhance-safety-measures/"
+        "https://cryptobriefing.com/anthropic-ceo-calls-for-ai-development-slowdown-to-enhance-safety-measures/",
+        "https://www.foxbusiness.com/fox-news-tech/anthropic-ceo-backs-ai-pause-one-condition",
+        "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins",
+        "https://www.ibtimes.com/anthropic-ceo-global-ai-pause-china-3810582"
       ],
       "category": "Anthropic",
-      "coverage_count": 6
+      "coverage_count": 7
     },
     {
       "id": "gemini-3-8-flash-cyber",
@@ -11794,6 +11800,42 @@
       "sources": [
         "https://news.bloomberglaw.com/litigation/new-yorks-raise-act-is-the-blueprint-for-ai-regulation-to-come",
         "https://www.mofo.com/resources/insights/260105-new-york-enacts-the-raise-act-regulating-frontier-ai-models"
+      ],
+      "category": "Wildcard",
+      "coverage_count": 1
+    },
+    {
+      "id": "anthropic-india-applied-ai-lab",
+      "title": "Anthropic Applied AI Lab in India: embedded engineers, govt + NGO focus, early 2027",
+      "first_seen": "2026-12-09T12:00:00Z",
+      "last_updated": "2026-12-09T12:00:00Z",
+      "key_facts": [
+        "Announced Dec 3 2026; small team of local engineers will embed with government agencies, national institutions, and NGOs focused on public benefit",
+        "Currently working with India National e-Governance Division (citizen services) and CERT-In (AI-based cyber defense)",
+        "Lab operational expected early 2027; no headcount or investment figure disclosed; follows Bengaluru office (Feb 2026) and India AI Impact Summit commitments"
+      ],
+      "sources": [
+        "https://thenextweb.com/news/anthropic-india-applied-ai-lab-2027",
+        "https://yourstory.com/2026/12/anthropic-to-set-up-applied-frontier-ai-lab-in-india",
+        "https://www.anthropic.com/news/bengaluru-office-partnerships-across-india"
+      ],
+      "category": "Anthropic",
+      "coverage_count": 1
+    },
+    {
+      "id": "claude-dwarf-planet-2026-ed138",
+      "title": "Amateurs used Claude to find dwarf planet candidate 2026 ED138 at 46 AU (Dec 2026)",
+      "first_seen": "2026-12-09T12:00:00Z",
+      "last_updated": "2026-12-09T12:00:00Z",
+      "key_facts": [
+        "Three amateurs (Joshua Wolk, Luke Farritor, Will DePue) used Claude to find dwarf planet candidate 2026 ED138 in public Rubin Observatory + DECAM + CFHT archive data",
+        "Object at ~46 AU, estimated 600-1500 km diameter; Claude debugged a bug in their orbit calculation code",
+        "Rubin Solar System team lead Mario Juric says probably real; IAU not formally recognized yet"
+      ],
+      "sources": [
+        "https://aiweekly.co/alerts/amateurs-use-claude-to-spot-candidate-dwarf-planet-in-rubin-data",
+        "https://www.iflscience.com/rubin-observatory-may-have-just-found-the-solar-systems-6th-dwarf-planet-hiding-just-beyond-pluto-85048",
+        "https://www.theregister.com/a/5306204"
       ],
       "category": "Wildcard",
       "coverage_count": 1
