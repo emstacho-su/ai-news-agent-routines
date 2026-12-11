@@ -11753,18 +11753,24 @@
       "id": "claude-design-site-closure",
       "title": "Claude Design standalone site (claude.ai/design) closes December 14 2026",
       "first_seen": "2026-12-08T12:06:03Z",
-      "last_updated": "2026-12-08T12:06:03Z",
+      "last_updated": "2026-12-11T12:07:25.168175Z",
       "key_facts": [
         "Standalone claude.ai/design site closes Dec 14 2026; feature continues as artifact type inside Claude",
         "Chat history and comments do NOT auto-migrate; deleted at closure unless manually moved",
-        "Users must use 'Move to Claude' per project or download ZIP before Dec 14"
+        "Users must use 'Move to Claude' per project or download ZIP before Dec 14",
+        "Chats and inline comments inside Claude Design will NOT be migrated — permanently deleted after Dec 14 closure",
+        "Starter-theme and empty design systems excluded from migration even if customized",
+        "ZDR orgs must have Owner enable artifacts before migration proceeds; otherwise download ZIP",
+        "Claude Science app closes Dec 16 (most plans), Jan 8 2027 (Enterprise); use Claude Science plugin inside Claude after"
       ],
       "sources": [
         "https://claude.com/changelog/claude-design-has-moved-into-claude",
-        "https://tygartmedia.com/claude-design-standalone-closes-december-14-migration/"
+        "https://tygartmedia.com/claude-design-standalone-closes-december-14-migration/",
+        "https://theaicareerlab.com/blog/is-claude-design-shutting-down-december-14-2026",
+        "https://aitoolranked.com/news/claude-design-closes-december-14-claude-science-app-december-16-how-to-move-your-work"
       ],
       "category": "Anthropic",
-      "coverage_count": 1
+      "coverage_count": 2
     },
     {
       "id": "deepmind-lean-28k-formalizations",
@@ -11856,6 +11862,66 @@
         "https://www.theregister.com/a/5306204"
       ],
       "category": "Wildcard",
+      "coverage_count": 1
+    },
+    {
+      "id": "broadcom-q4-fy2026-earnings",
+      "title": "Broadcom Q4 FY2026: $35.4B revenue (+97% YoY), AI chip $22.3B; Anthropic named largest XPU customer FY2027",
+      "first_seen": "2026-12-11T12:07:25.168175Z",
+      "last_updated": "2026-12-11T12:07:25.168175Z",
+      "key_facts": [
+        "Q4 FY2026 revenue $35.4B (+97% YoY), beat $34.8B company guide; AI semiconductor revenue $22.3B (beat $21.7B guide)",
+        "Q1 FY2027 guidance: ~$38.7B total revenue (+100% YoY); AI semiconductor portion ~$26B",
+        "CEO Hock Tan stated Anthropic is on track to become Broadcom's largest XPU customer in FY2027",
+        "FY2027 AI semiconductor revenue path: $115B (prior guide); FY2028 'line of sight' to $230B",
+        "Non-GAAP EPS Q4 FY2026: $3.91 vs ~$3.81 expected; Broadcom's XPU/custom ASIC business is core to Anthropic's inference cost stack"
+      ],
+      "sources": [
+        "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/",
+        "https://247wallst.com/cards/broadcom-q4-2026-earnings-avgo-01m9eatbdnfhg3p5wkzy45xhkr",
+        "https://www.panabee.com/news/broadcom-earnings-q4-2026",
+        "https://fourweekmba.com/ai-broadcoms-ai-chip-sales-hit-22-3b-600m-over-its-guide/"
+      ],
+      "category": "Wildcard",
+      "coverage_count": 1
+    },
+    {
+      "id": "openai-arr-plateau-q4-2026",
+      "title": "OpenAI annualized revenue stalled at ~$50B through November 2026; ~20% below own Q4 target",
+      "first_seen": "2026-12-11T12:07:25.168175Z",
+      "last_updated": "2026-12-11T12:07:25.168175Z",
+      "key_facts": [
+        "WSJ Dec 3 2026: OpenAI ARR ~$50B at end of November, roughly unchanged since September",
+        "~20% below OpenAI's internal Q4 target; one source puts miss at ~29% below $70B+ investor projection from October",
+        "Anthropic Q3 quarterly revenue $16.956B (~1.7x OpenAI's Q3 ~$10B quarterly revenue)",
+        "Plateau came despite Nov 17 flagship model launch; possible billing error undercharged users Nov 17-25",
+        "OpenAI ad business reported $3B ARR; confidentially filed for IPO June 2026, possible 2027 listing"
+      ],
+      "sources": [
+        "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+        "https://stockanalysis.com/news/openai-trails-q4-revenue-targets/",
+        "https://blockspace.media/insight/openai-revenue-misses-q4-target/"
+      ],
+      "category": "Wildcard",
+      "coverage_count": 1
+    },
+    {
+      "id": "midjourney-v9",
+      "title": "Midjourney V9: live generation previews, 4K upscaling, thinking mode (Dec 9 2026)",
+      "first_seen": "2026-12-11T12:07:25.168175Z",
+      "last_updated": "2026-12-11T12:07:25.168175Z",
+      "key_facts": [
+        "Shipped Dec 9 2026 to all existing subscribers via web app and Discord; no weights released, no public API",
+        "New features: live generation previews (renders update in real time), dedicated 4K upscaler, legible in-image typography",
+        "Thinking mode: compute-intensive generation path, reportedly ~2x cost of standard generation",
+        "Standard V9 generations ~20% more expensive than V7/V8; pricing from pre-release reports, may change",
+        "No separate signup required for existing subscribers"
+      ],
+      "sources": [
+        "https://alphasignal.ai/news/midjourney-v9-ships-4k-upscaling-live-previews-and-thinking-mode",
+        "https://toolnavs.com/article/4133-midjourney-v9-launches-with-live-previews-4k-upscaling-and-a-thinking-mode"
+      ],
+      "category": "Tools & Frameworks",
       "coverage_count": 1
     }
   ]
