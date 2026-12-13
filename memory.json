@@ -11964,6 +11964,116 @@
       ],
       "category": "Model Releases",
       "coverage_count": 1
+    },
+    {
+      "id": "tom-brown-anthropic-trump-accounts",
+      "title": "Tom Brown pledges ~$2.4B in Anthropic shares to ~20M US children via Trump Accounts (Dec 11 2026)",
+      "first_seen": "2026-12-13T12:02:00Z",
+      "last_updated": "2026-12-13T12:02:00Z",
+      "key_facts": [
+        "Anthropic co-founder Tom Brown and wife Michelle pledged ~20M personal Anthropic shares (~$2.3-2.4B at current prices) to nearly 20 million US children through Trump Accounts (custodial investment accounts)",
+        "Announced Dec 11 2026; Elon Musk stated he would match with one share; shares held minimum 5 years per Trump Account rules",
+        "Roughly ~8% of Brown's Anthropic stake; transfer mechanics unresolved publicly as of announcement",
+        "Part of broader Anthropic co-founder pledge to donate 80% of equity established at company founding in 2021"
+      ],
+      "sources": [
+        "https://fortune.com/2026/12/11/dad-little-money-savings-anthropic-cofounder-tom-brown-stock-20-million-kids/",
+        "https://aiweekly.co/alerts/anthropic-co-founder-tom-brown-pledges-24b-of-personal-shares-to-20m-us",
+        "https://sfstandard.com/2026/12/11/tom-brown-anthropic-shares-donate-kids-trump-accounts/"
+      ],
+      "category": "Anthropic",
+      "coverage_count": 1
+    },
+    {
+      "id": "github-copilot-programmatic-tool-calling",
+      "title": "GitHub Copilot programmatic tool calling public preview: MCP-aware multi-step programs without per-step AI round-trips (Dec 10 2026)",
+      "first_seen": "2026-12-13T12:02:00Z",
+      "last_updated": "2026-12-13T12:02:00Z",
+      "key_facts": [
+        "Launched Dec 10 2026 as opt-in public preview in Copilot CLI, Copilot app, VS Code, and Copilot SDK",
+        "Lets a developer write a program that runs a sequence of tool calls (including MCP tools) without sending every step back to the AI model; reduces model round-trips for multi-step tasks",
+        "Per-session toggle in SDK; settings command in CLI; small per-request overhead; computer-use MCP tools remain direct-only",
+        "All existing permission prompts, hooks, and sandbox settings still apply"
+      ],
+      "sources": [
+        "https://letsdatascience.com/news/github-copilot-adds-opt-in-programmatic-tool-calling-in-publ-6080d949",
+        "https://docs.github.com/en/copilot/concepts/prompting-and-context/programmatic-tool-calling",
+        "https://github.blog/ai-and-ml/github-copilot/how-were-making-github-copilot-smarter-with-fewer-tools/"
+      ],
+      "category": "Tools & Frameworks",
+      "coverage_count": 1
+    },
+    {
+      "id": "grafana-o11y-1-gavel-1",
+      "title": "Grafana Labs O11y-1 Flash (27B open-weight observability model) + Gavel-1 agent judge models (Dec 10 2026)",
+      "first_seen": "2026-12-13T12:02:00Z",
+      "last_updated": "2026-12-13T12:02:00Z",
+      "key_facts": [
+        "O11y-1 Flash: 27B open-weight (Apache 2.0), LoRA fine-tune of Qwen3.8-27B; builds dashboards, queries, incident triage; integrates with Grafana MCP server; 81.3% on o11y-bench vs 64.1% base (Grafana internal figures)",
+        "Gavel-1: family of agent judge/decision models; full Gavel-1 in Grafana Cloud private preview; Gavel-1 Flash (5B) and Nano (2B) open-weight; judges whether AI agent completed its task",
+        "Grafana reports Gavel-1 Flash scores level with Haiku 5.5 at 4% of cost on internal JudgeBench; model card explicitly notes Flash is not a reliable pass/fail judge",
+        "First accessible open-weight model family explicitly designed for agent evaluation"
+      ],
+      "sources": [
+        "https://grafana.com/press/2026/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+        "https://grafana.com/blog/introducing-gavel-1/",
+        "https://ai-tldr.dev/releases/grafana-o11y-1-flash-gavel-1/"
+      ],
+      "category": "Tools & Frameworks",
+      "coverage_count": 1
+    },
+    {
+      "id": "meta-universal-brain-model",
+      "title": "Meta FAIR open-sources Universal Brain Model: multi-modal brain recording foundation model (Dec 9 2026)",
+      "first_seen": "2026-12-13T12:02:00Z",
+      "last_updated": "2026-12-13T12:02:00Z",
+      "key_facts": [
+        "Meta FAIR open-sourced Universal Brain Model Dec 9 2026; processes fMRI, EEG, MEG across subjects and tasks",
+        "General-purpose brain encoder trained on large multi-dataset corpus; transfers to downstream cognitive decoding without full fine-tuning",
+        "No independent benchmark results or peer-reviewed paper confirmed at time of briefing"
+      ],
+      "sources": [
+        "https://ai-tldr.dev/"
+      ],
+      "category": "Research & Technical",
+      "coverage_count": 1
+    },
+    {
+      "id": "uk-us-china-ai-safety-accord",
+      "title": "UK government pushes US and China toward inspection-style AI safety accord; UK AISI releases 3 frontier AI best practices (Dec 10 2026)",
+      "first_seen": "2026-12-13T12:02:00Z",
+      "last_updated": "2026-12-13T12:02:00Z",
+      "key_facts": [
+        "UK government seeking multilateral agreement giving outside inspectors deep access to frontier AI companies in US and China; framed analogously to nuclear inspection regimes (Bloomberg Dec 10-11)",
+        "Target: early 2027 framework; larger summit tentatively November 2027; neither Washington nor Beijing has publicly committed",
+        "UK AISI separately released three voluntary technical best practices for training and evaluating frontier AI systems on Dec 10, timed ahead of G20 summit in Miami",
+        "US-UK bilateral AI safety partnership (joint testing, shared evals) already operational; US-China AI safety incident notification mechanism established Sept 21 2026"
+      ],
+      "sources": [
+        "https://fourweekmba.com/ai-uk-seeks-us-china-ai-accord-37-months-after-bletchley-deal/",
+        "https://letsdatascience.com/news/uk-seeks-us-china-ai-safety-accord-with-inspection-style-acc-f2a79068"
+      ],
+      "category": "Wildcard",
+      "coverage_count": 1
+    },
+    {
+      "id": "ercot-data-center-delays-dec2026",
+      "title": "ERCOT delays 18 Texas AI data center projects (~11 GW) after Governor Abbott audit (Dec 10 2026)",
+      "first_seen": "2026-12-13T12:02:00Z",
+      "last_updated": "2026-12-13T12:02:00Z",
+      "key_facts": [
+        "ERCOT postponed interconnection approval for 18 AI-related data center projects totaling ~11 GW of projected demand on Dec 10, following Governor Abbott-ordered audit",
+        "Two-thirds of 429 data-center projects seeking grid connections lack a signed customer; ERCOT projects data centers could triple Texas grid use by 2032",
+        "Nscale (tied to Anthropic, West Virginia) and Rowan Digital Infrastructure (Texas) separately paused projects",
+        "Texas PUC reviews ERCOT findings Dec 17; incoming Governor Hinojosa pledged broader pause pending resident-protection rules"
+      ],
+      "sources": [
+        "https://www.bisnow.com/news/national/data-center-development/texas-presses-pause-on-18-data-center-projects-grid-connection-after-audit",
+        "https://letsdatascience.com/news/texas-grid-operator-postpones-18-ai-projects-amid-abbott-ord-25015f03",
+        "https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm"
+      ],
+      "category": "Wildcard",
+      "coverage_count": 1
     }
   ]
 }
