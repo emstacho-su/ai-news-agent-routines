@@ -9654,7 +9654,7 @@
       "id": "storm-0940-artex-microsoft-oct-2026",
       "title": "Storm-0940 uses ARTEX open-source AI pentest framework to compromise 2,250+ Microsoft 365 tenants (Oct 2026)",
       "first_seen": "2026-10-23T12:05:40Z",
-      "last_updated": "2026-11-27T12:05:34Z",
+      "last_updated": "2026-12-14T12:06:08Z",
       "key_facts": [
         "China-state-aligned Storm-0940 used open-source ARTEX AI pentest framework starting Sep 2026",
         "ARTEX can plug in any AI model to automate recon and data exfiltration; publicly available",
@@ -9665,17 +9665,21 @@
         "FBI issued Nov 2026 warning: ARTEX in active use by both criminal and state-linked groups",
         "Cisco Talos Nov 13 2026 advisory lists ARTEX among observed AI-enabled pentest frameworks in the wild",
         "Researchers found 1,600+ publicly exposed ARTEX console instances in early November despite original repo removal in early October",
-        "Commercial forks (ScopeWeaver, ARTEX PRO) and archived copies keep it accessible post-takedown"
+        "Commercial forks (ScopeWeaver, ARTEX PRO) and archived copies keep it accessible post-takedown",
+        "CrowdStrike Dec 2026: updated count to ~290 organizations in ~60 countries, including government agencies in 41 countries and ~100 think tanks",
+        "Google reports Chinese government groups now developing homegrown ARTEX-style AI attack framework in-house"
       ],
       "sources": [
         "https://cyberscoop.com/?p=91224",
         "https://bleepingcomputer.com/news/security/chinese-hackers-use-artex-ai-in-automated-attacks-against-200-orgs",
         "https://darkreading.com/cyberattacks-data-breaches/artex-ai-pen-test-tool-hackers-weapon",
         "https://www.picussecurity.com/resource/blog/artex-in-the-wild-how-threat-actors-weaponize-an-ai-pentesting-agent",
-        "https://fourweekmba.com/ai-microsoft-discloses-ai-run-attack-that-reached-2250-tenants/"
+        "https://fourweekmba.com/ai-microsoft-discloses-ai-run-attack-that-reached-2250-tenants/",
+        "https://decrypt.co/384992/free-ai-tool",
+        "https://cryptobriefing.com/crowdstrike-vapor-panda-artex-ai-espionage/"
       ],
       "category": "Research & Technical",
-      "coverage_count": 2
+      "coverage_count": 3
     },
     {
       "id": "1password-for-agents",
@@ -11772,7 +11776,7 @@
       "id": "claude-design-site-closure",
       "title": "Claude Design standalone site (claude.ai/design) closes December 14 2026",
       "first_seen": "2026-12-08T12:06:03Z",
-      "last_updated": "2026-12-11T12:07:25.168175Z",
+      "last_updated": "2026-12-14T12:06:08Z",
       "key_facts": [
         "Standalone claude.ai/design site closes Dec 14 2026; feature continues as artifact type inside Claude",
         "Chat history and comments do NOT auto-migrate; deleted at closure unless manually moved",
@@ -11780,7 +11784,8 @@
         "Chats and inline comments inside Claude Design will NOT be migrated \u2014 permanently deleted after Dec 14 closure",
         "Starter-theme and empty design systems excluded from migration even if customized",
         "ZDR orgs must have Owner enable artifacts before migration proceeds; otherwise download ZIP",
-        "Claude Science app closes Dec 16 (most plans), Jan 8 2027 (Enterprise); use Claude Science plugin inside Claude after"
+        "Claude Science app closes Dec 16 (most plans), Jan 8 2027 (Enterprise); use Claude Science plugin inside Claude after",
+        "Site closed Dec 14 2026 as scheduled; claude.ai/design bookmarks and workflows now redirected to main Claude interface"
       ],
       "sources": [
         "https://claude.com/changelog/claude-design-has-moved-into-claude",
@@ -11789,7 +11794,7 @@
         "https://aitoolranked.com/news/claude-design-closes-december-14-claude-science-app-december-16-how-to-move-your-work"
       ],
       "category": "Anthropic",
-      "coverage_count": 2
+      "coverage_count": 3
     },
     {
       "id": "deepmind-lean-28k-formalizations",
@@ -12071,6 +12076,62 @@
         "https://www.bisnow.com/news/national/data-center-development/texas-presses-pause-on-18-data-center-projects-grid-connection-after-audit",
         "https://letsdatascience.com/news/texas-grid-operator-postpones-18-ai-projects-amid-abbott-ord-25015f03",
         "https://www.insurancejournal.com/news/southcentral/2026/12/11/895564.htm"
+      ],
+      "category": "Wildcard",
+      "coverage_count": 1
+    },
+    {
+      "id": "amodei-time-poy-2026",
+      "title": "Dario Amodei named TIME Person of the Year 2026 following Anthropic IPO",
+      "first_seen": "2026-12-14T12:06:08Z",
+      "last_updated": "2026-12-14T12:06:08Z",
+      "key_facts": [
+        "TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year, announced Dec 10 2026",
+        "First solo AI CEO to receive the honor; last year was the collective \"Architects of AI\" group",
+        "Selection framed around blockbuster Anthropic Nasdaq IPO (Nov 19, 11.50/share, +24% since) and his public safety warnings",
+        "Print issue ships Dec 18 2026"
+      ],
+      "sources": [
+        "https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382",
+        "https://deadline.com/2026/12/dario-amodei-time-magazine-person-of-the-year-1237246591/",
+        "https://www.prnewswire.com/news-releases/time-names-the-2026-time-person-of-the-year-dario-amodei-302963449.html"
+      ],
+      "category": "Anthropic",
+      "coverage_count": 1
+    },
+    {
+      "id": "microsoft-brad-smith-ai-safety-law-2027",
+      "title": "Microsoft Brad Smith urges Congress to pass AI safety legislation by mid-2027",
+      "first_seen": "2026-12-14T12:06:08Z",
+      "last_updated": "2026-12-14T12:06:08Z",
+      "key_facts": [
+        "Microsoft president Brad Smith testified Dec 8 2026, calling for bipartisan AI safety law by first half of 2027",
+        "Proposal: mandatory frontier model safety evaluations, government power to halt releases, risk-based KYC checks at cloud providers",
+        "Nvidia CEO Jensen Huang testified at same hearing that no new laws are needed",
+        "No bill drafted yet; mid-2027 passage would require fast movement in new Congress session"
+      ],
+      "sources": [
+        "https://geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases",
+        "https://www.esecurityplanet.com/artificial-intelligence/news-microsoft-ai-safety-legislation-frontier-models/",
+        "https://cryptobriefing.com/microsoft-urges-congress-ai-safety-legislation/"
+      ],
+      "category": "Wildcard",
+      "coverage_count": 1
+    },
+    {
+      "id": "samsung-rebellions-investment-dec2026",
+      "title": "Samsung weighs ~$150-200M stake in Korean AI chip maker Rebellions ahead of IPO",
+      "first_seen": "2026-12-14T12:06:08Z",
+      "last_updated": "2026-12-14T12:06:08Z",
+      "key_facts": [
+        "Samsung reportedly considering $150-200M investment in Rebellions as part of a new funding round (Dec 10 2026 report)",
+        "Rebellions merged with SAPEON Korea in 2025 to become Korea's first AI chip unicorn; prior $250M Series C included Samsung Ventures",
+        "New round structured ahead of Rebellions IPO; targets NPU/AI accelerator market as Nvidia GPU alternative",
+        "Specific dollar figure unverified; thin sourcing \u2014 awaiting Korean financial outlet confirmation"
+      ],
+      "sources": [
+        "https://cryptobriefing.com/samsung-rebellions-ai-chip-funding/",
+        "https://getcoai.com/news/samsung-invests-150m-in-rebellions-as-south-korea-targets-ai-chip-market"
       ],
       "category": "Wildcard",
       "coverage_count": 1
