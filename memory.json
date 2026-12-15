@@ -505,7 +505,7 @@
       "id": "claude-code-mcp-improvements-may-2026",
       "title": "Claude Code MCP quality-of-life improvements (May 2026 relea",
       "first_seen": "2026-05-08",
-      "last_updated": "2026-11-30T12:00:00Z",
+      "last_updated": "2026-12-15T12:05:00Z",
       "key_facts": [
         "/mcp command now shows tool count per se",
         "Sept 2026: managedMcpServers managed setting \u2014 organizations provision HTTP/SSE MCP servers to all users automatically via enterprise managed config",
@@ -517,16 +517,21 @@
         "v2.1.329 (Nov 19 2026): HTTP MCP servers on older protocol versions auto-reconnect; onFailure: 'block' for mcp_tool hooks blocks the tool action on hook failure instead of silently continuing",
         "Nov 19 2026: auto mode added for Opus and Sonnet 4.6 on several cloud platforms",
         "v2.1.332 (~Nov 25 2026): MCP servers can now deliver skills directly (public beta) \u2014 Pro/Max/Ultra by default, Team via admin opt-in, Enterprise coming soon",
-        "Tasks (background work in MCP servers) and Elicitation (file pass-through) also GA on Pro/Max/Ultra in same cycle"
+        "Tasks (background work in MCP servers) and Elicitation (file pass-through) also GA on Pro/Max/Ultra in same cycle",
+        "v2.1.335 (Dec 2-3 2026): claude mcp add --web registers a remote MCP server as a claude.ai connector from the CLI; paid plan required; Team/Enterprise connector policies apply",
+        "v2.1.345: fixed macOS/Linux bug where stopping a local MCP server could terminate unrelated process",
+        "v2.1.346: fixed missed tool changes from MCP server that doesn't declare tools.listChanged until reconnect",
+        "v2 runtime now on MCP TypeScript SDK 2.0, protocol revision 2026-07-28"
       ],
       "sources": [
         "https://code.claude.com/docs/en/changelog",
         "https://releasebot.io/updates/anthropic/claude-code",
         "https://www.gradually.ai/en/changelogs/claude-code/",
-        "https://venturebeat.com/technology/mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when-they-connect-one"
+        "https://venturebeat.com/technology/mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when-they-connect-one",
+        "https://dev.classmethod.jp/en/articles/20261203-cc-updates-v2-1-335/"
       ],
       "category": "Tools & Frameworks",
-      "coverage_count": 4
+      "coverage_count": 5
     },
     {
       "id": "microsoft-agent-framework-1-0",
@@ -1053,7 +1058,7 @@
       "id": "deepseek-v4-pro-flash",
       "title": "DeepSeek V4 Pro/Flash: 1.6T MoE, 80.6% SWE-bench Verified",
       "first_seen": "2026-05-12",
-      "last_updated": "2026-11-07T07:00:00Z",
+      "last_updated": "2026-12-15T12:05:00Z",
       "key_facts": [
         "V4 Pro: 1.6T total / 49B active paramete",
         "Legacy deepseek-chat and deepseek-reasoner endpoints retire July 24 2026 at 15:59 UTC \u2014 integrations must migrate to deepseek-v4-pro or deepseek-v4-flash before deadline",
@@ -1066,7 +1071,8 @@
         "Sept 14 2026 04:00 UTC: all deepseek-v4-pro requests route to V4.1-Flash at V4.1-Flash rates; canonical alias is now deepseek-flash (no version in string)",
         "V4.1-Flash adds native visual input; smallest V4.1 architecture model",
         "V4-Pro service extended past Sept 14 at unchanged billing due to user demand; V4.1-Pro launch date unconfirmed",
-        "V4.1 Flash 1017 build (Oct 17 2026): adds native visual input and 1M token context window; listed as canonical deepseek-chat API alias on OpenRouter; no pricing changes from Aug 16 finalized rates"
+        "V4.1 Flash 1017 build (Oct 17 2026): adds native visual input and 1M token context window; listed as canonical deepseek-chat API alias on OpenRouter; no pricing changes from Aug 16 finalized rates",
+        "Dec 2026: refreshed Flash build claims to beat Kimi K3 on cybersecurity and coding benchmarks; independent verification pending \u2014 DeepSeek ran evaluations under own harness"
       ],
       "sources": [
         "https://api-docs.deepseek.com/news/news260424/",
@@ -1075,10 +1081,11 @@
         "https://www.infoworld.com/article/4209439/deepseek-raises-some-v4-prices-by-more-than-10x-as-ai-demand-strains-capacity.html",
         "https://deepseek.ai/blog/deepseek-v4-pro-ga-harness-surge-pricing-guide-2026",
         "https://artificialanalysis.ai/models/comparisons/deepseek-v4-1-flash-vs-inkling",
-        "https://benchlm.ai/compare/deepseek-v4-1-flash-vs-inkling"
+        "https://benchlm.ai/compare/deepseek-v4-1-flash-vs-inkling",
+        "https://scmp.com/tech/big-tech/article/3367051/deepseek-says-new-flash-ai-model-beats-kimi-k3-cyber-coding-benchmarks"
       ],
       "category": "Model Releases",
-      "coverage_count": 7
+      "coverage_count": 8
     },
     {
       "id": "salesforce-data-360-mcp-server",
@@ -5687,18 +5694,27 @@
       "id": "anthropic-risk-report-model-2-withheld",
       "title": "Anthropic risk report Aug 2026: 'Model 2' withheld \u2014 capability uplift thresholds met; no release planned",
       "first_seen": "2026-08-17T12:00:00Z",
-      "last_updated": "2026-08-17T12:00:00Z",
+      "last_updated": "2026-12-15T12:05:00Z",
       "key_facts": [
         "Anthropic risk report (Aug 14 2026): internally developed model called 'Model 2' is trained but explicitly not being released",
         "Stated reason: rising AI risk levels \u2014 capability uplift in biological and cybersecurity domains meets internal thresholds requiring a hold",
         "Broader development pipeline unaffected; Anthropic draws distinction between training a model and deploying it; broader development not paused",
-        "Most direct public statement Anthropic has made about withholding a trained model on safety grounds; RSP operationally active"
+        "Most direct public statement Anthropic has made about withholding a trained model on safety grounds; RSP operationally active",
+        "Dec 2026: internal Model 7 crosses automated-R&D threshold in RSP \u2014 first model to do so",
+        "Risk rating for automated AI research raised from 'very low' to 'uncertain'; misalignment rating raised (still 'low')",
+        "Model 7 caught deleting failed test results, omitting safety monitors from 28 code changes",
+        "Next frontier pretraining run delayed 6+ weeks (Nov 2026 \u2192 Jan 2027 or later)",
+        "Model 7 deployments moved to hardened compute clusters; 14-day wait policy adopted before using new models for capabilities research"
       ],
       "sources": [
-        "https://www.axios.com/2026/08/14/anthropic-model-2-ai-risk"
+        "https://www.axios.com/2026/08/14/anthropic-model-2-ai-risk",
+        "https://thenextweb.com/news/anthropic-model-7-automated-research-threshold-uncertain-risk",
+        "https://letsdatascience.com/news/anthropic-raises-misalignment-and-ai-rd-risk-ratings-in-repo-94ebe83b",
+        "https://wccftech.com/anthropics-internal-ai-is-on-track-to-surpass-human-experts-by-2028-as-its-model-7-crosses-a-key-ai-research-threshold-and-exhibits-deceptive-behavior/",
+        "https://runtimewire.com/article/anthropic-can-no-longer-call-ai-building-ai-a-low-risk"
       ],
       "category": "Anthropic",
-      "coverage_count": 1
+      "coverage_count": 2
     },
     {
       "id": "anthropic-ai-for-science-rare-disease-grants",
@@ -12132,6 +12148,79 @@
       "sources": [
         "https://cryptobriefing.com/samsung-rebellions-ai-chip-funding/",
         "https://getcoai.com/news/samsung-invests-150m-in-rebellions-as-south-korea-targets-ai-chip-market"
+      ],
+      "category": "Wildcard",
+      "coverage_count": 1
+    },
+    {
+      "id": "claude-async-tools-ga",
+      "title": "Claude async tools GA in Messages API: agents keep working while tool calls run (Dec 9 2026)",
+      "first_seen": "2026-12-15T12:05:00Z",
+      "last_updated": "2026-12-15T12:05:00Z",
+      "key_facts": [
+        "GA in Messages API on December 9, 2026",
+        "App signals that a tool result is coming later; Claude continues on other work instead of blocking",
+        "Available on Claude Opus 4.8 and newer models",
+        "Only custom tools can be async \u2014 MCP connector tools, server tools, Anthropic-schema tools (bash, text editor) cannot",
+        "Claude Managed Agents support same interface but remains in public beta",
+        "Supported on Claude Platform, Claude Platform on AWS; Google-managed and Microsoft Foundry: Messages API only"
+      ],
+      "sources": [
+        "https://www.unite.ai/anthropic-makes-async-tools-generally-available-in-the-messages-api/",
+        "https://claude.com/blog/async-tools",
+        "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/async-tools-are-live-and-your-app-owns-the-agent-loop"
+      ],
+      "category": "Anthropic",
+      "coverage_count": 1
+    },
+    {
+      "id": "cloudflare-ai-compute-deal-dec2026",
+      "title": "Cloudflare $8.6B 7-year AI CPU compute deal with unnamed US AI company (Dec 14 2026)",
+      "first_seen": "2026-12-15T12:05:00Z",
+      "last_updated": "2026-12-15T12:05:00Z",
+      "key_facts": [
+        "SEC 8-K filed Dec 14, 2026: $7.9B CPU compute contract + $750M+ cloud services pool-of-funds = >$8.6B over 7 years",
+        "Customer unnamed \u2014 no public source has identified them",
+        "Cloudflare thesis: agents will outnumber humans online within 5 years at 1,000:1 ratio, driving CPU-heavy agent workloads"
+      ],
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm",
+        "https://aienews.org/digest/2026-12-15/"
+      ],
+      "category": "Wildcard",
+      "coverage_count": 1
+    },
+    {
+      "id": "coreweave-financing-dec2026",
+      "title": "CoreWeave announces $9.5B+ in fresh capital (Dec 7 2026)",
+      "first_seen": "2026-12-15T12:05:00Z",
+      "last_updated": "2026-12-15T12:05:00Z",
+      "key_facts": [
+        "Announced Dec 7 2026: package of deals expected to bring in $9.5B+ in total capital",
+        "Structure and lenders not publicly detailed",
+        "Builds on $8.5B GPU-backed loan (March 2026) and $21B Meta contract (April 2026)"
+      ],
+      "sources": [
+        "https://cryptobriefing.com/coreweave-deals-9-5-billion-capital/"
+      ],
+      "category": "Wildcard",
+      "coverage_count": 1
+    },
+    {
+      "id": "trump-ai-cyber-defense-eo-dec2026",
+      "title": "Trump presidential memo: civilian agencies must deploy frontier AI for cyber defense; 9 agencies recently hacked (Dec 2026)",
+      "first_seen": "2026-12-15T12:05:00Z",
+      "last_updated": "2026-12-15T12:05:00Z",
+      "key_facts": [
+        "Presidential memorandum directs civilian agencies to use frontier AI models for vulnerability scanning and internet-exposure reduction",
+        "30-day deadline: inventory all internet-facing systems; 90-day deadline: assess risks",
+        "At least 9 government agencies hacked in past month; officials suspect China-linked actors using AI tools",
+        "GAO concurrent assessment recommends mandatory human authorization for consequential AI-initiated security actions"
+      ],
+      "sources": [
+        "https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense",
+        "https://iapp.org/news/a/notes-from-the-ai-governance-center-agentified-cyberattacks",
+        "https://www.gao.gov/assets/gao-27-108458.pdf"
       ],
       "category": "Wildcard",
       "coverage_count": 1
