@@ -505,7 +505,7 @@
       "id": "claude-code-mcp-improvements-may-2026",
       "title": "Claude Code MCP quality-of-life improvements (May 2026 relea",
       "first_seen": "2026-05-08",
-      "last_updated": "2026-12-15T12:05:00Z",
+      "last_updated": "2026-12-16T12:02:00Z",
       "key_facts": [
         "/mcp command now shows tool count per se",
         "Sept 2026: managedMcpServers managed setting \u2014 organizations provision HTTP/SSE MCP servers to all users automatically via enterprise managed config",
@@ -521,17 +521,19 @@
         "v2.1.335 (Dec 2-3 2026): claude mcp add --web registers a remote MCP server as a claude.ai connector from the CLI; paid plan required; Team/Enterprise connector policies apply",
         "v2.1.345: fixed macOS/Linux bug where stopping a local MCP server could terminate unrelated process",
         "v2.1.346: fixed missed tool changes from MCP server that doesn't declare tools.listChanged until reconnect",
-        "v2 runtime now on MCP TypeScript SDK 2.0, protocol revision 2026-07-28"
+        "v2 runtime now on MCP TypeScript SDK 2.0, protocol revision 2026-07-28",
+        "v2.1.345 MCP event subscriptions opt-in beta (Dec 15 2026): MCP servers can push events to Claude Code; enable with CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1 on v2.1.345+; Pro/Max/Ultra; subject to change"
       ],
       "sources": [
         "https://code.claude.com/docs/en/changelog",
         "https://releasebot.io/updates/anthropic/claude-code",
         "https://www.gradually.ai/en/changelogs/claude-code/",
         "https://venturebeat.com/technology/mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when-they-connect-one",
-        "https://dev.classmethod.jp/en/articles/20261203-cc-updates-v2-1-335/"
+        "https://dev.classmethod.jp/en/articles/20261203-cc-updates-v2-1-335/",
+        "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code"
       ],
       "category": "Tools & Frameworks",
-      "coverage_count": 5
+      "coverage_count": 6
     },
     {
       "id": "microsoft-agent-framework-1-0",
@@ -12221,6 +12223,69 @@
         "https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense",
         "https://iapp.org/news/a/notes-from-the-ai-governance-center-agentified-cyberattacks",
         "https://www.gao.gov/assets/gao-27-108458.pdf"
+      ],
+      "category": "Wildcard",
+      "coverage_count": 1
+    },
+    {
+      "id": "anthropic-scaling-agents-report-dec2026",
+      "title": "Anthropic scaling-agents report Dec 2026: 43K agents vs 5,300 employees (8:1)",
+      "first_seen": "2026-12-16T12:02:00Z",
+      "last_updated": "2026-12-16T12:02:00Z",
+      "key_facts": [
+        "Published Dec 15 2026 by Anthropic Institute; primary-source operational measurement, not forecast",
+        "43,000 concurrent agents on most-used internal platform vs ~5,300 employees by October 2026 (up from ~30,000 agents in August)",
+        "Agent output on tasks estimated \u22651 work-week grew from 4% (March 2026) to 70% (October 2026)",
+        "Total agent work hours up 500-fold since late 2025",
+        "Paper describes infra changes required at scale and human-agent collaboration patterns; no model cards or agent names revealed"
+      ],
+      "sources": [
+        "https://www.anthropic.com/institute/scaling-agents",
+        "https://www.aninews.in/news/business/anthropic-says-it-has-more-ai-agents-at-work-now-outnumbering-employees-by-8120261216112128/",
+        "https://cryptobriefing.com/anthropic-ai-agent-work-hours-500-fold/"
+      ],
+      "category": "Anthropic",
+      "coverage_count": 1
+    },
+    {
+      "id": "openai-beals-conjecture-dec2026",
+      "title": "OpenAI unreleased model claims proof of Beal's conjecture (Dec 14-15 2026) [unverified]",
+      "first_seen": "2026-12-16T12:02:00Z",
+      "last_updated": "2026-12-16T12:02:00Z",
+      "key_facts": [
+        "Four manuscripts posted Dec 14-15 to OpenAI's public GitHub math repository; no formal OpenAI announcement",
+        "Main paper (45 pages): 'Beal's conjecture and primes of order three'; claims full proof by unnamed internal model",
+        "Lean 4 formalization included; compiles without errors (checks syntax, not semantic accuracy of encoding)",
+        "Beal's conjecture ($1M prize): A^x + B^y = C^z with x,y,z>2 \u2192 A, B, C share a common prime factor",
+        "Prize requires peer review + journal acceptance; neither has begun; materials described as 'raw research data at different stages of verification'",
+        "Distinct from Astra model and Erdos unit-distance conjecture stories"
+      ],
+      "sources": [
+        "https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/",
+        "https://www.unite.ai/openai-releases-model-generated-proof-of-beals-conjecture/",
+        "https://arxiv.org/pdf/2608.14673"
+      ],
+      "category": "Research & Technical",
+      "coverage_count": 1
+    },
+    {
+      "id": "senate-frontier-model-visibility-act-dec2026",
+      "title": "Senate Frontier Model Visibility Act (Banks-Kim): 72-hr AI risk reports + Commerce halt power",
+      "first_seen": "2026-12-16T12:02:00Z",
+      "last_updated": "2026-12-16T12:02:00Z",
+      "key_facts": [
+        "Introduced Dec 14 2026 by Sens. Jim Banks (R-IN) and Andy Kim (D-NJ)",
+        "72-hour notification to Commerce on material national security risk (stolen weights, insider threat, model attempting to disable safeguards)",
+        "Commerce can pause frontier AI work for up to 30 days on substantial/imminent risk finding",
+        "Commerce may place examiners inside a developer for up to 180 days; can examine records, systems, evaluations",
+        "48-hour congressional committee alert required after Commerce receives acute-risk notification",
+        "Open-weight models explicitly excluded from scope",
+        "Competing drafts: Reuters-reported bill would block model releases and preempt state law; Anthropic-proposed version requires federal court order rather than unilateral Commerce action"
+      ],
+      "sources": [
+        "https://cryptobriefing.com/senate-bill-commerce-halt-frontier-ai/",
+        "https://fourweekmba.com/ai-banks-kim-want-frontier-ai-labs-to-report-risks-in-72-hours/",
+        "https://thenextweb.com/news/senate-ai-bill-duty-of-care-block-model-releases-state-preemption"
       ],
       "category": "Wildcard",
       "coverage_count": 1
