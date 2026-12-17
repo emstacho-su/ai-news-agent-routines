@@ -12289,6 +12289,68 @@
       ],
       "category": "Wildcard",
       "coverage_count": 1
+    },
+    {
+      "id": "anthropic-nvidia-17b-chip-financing",
+      "title": "Anthropic in talks to borrow $17B from Goldman/Apollo/Blackstone for Nvidia chips (Dec 16 2026)",
+      "first_seen": "2026-12-17T12:06:11Z",
+      "last_updated": "2026-12-17T12:06:11Z",
+      "key_facts": [
+        "Bloomberg Dec 16 2026: early talks to borrow ~$17B to buy Nvidia chips; Goldman Sachs, Apollo, Blackstone weighing arranging the debt; not final",
+        "Would be the first deal under Nvidia's $500B chip-financing program (launched Aug 2026); Nvidia provides up to 25% protection against chip value declines on individual deals",
+        "Prior structured compute debt: $35B Apollo/Blackstone for Google TPU leases, $63B for Broadcom chip purchases (Oct 2026); Nvidia also committed $10B investment in Anthropic (Nov 2025)",
+        "Open question: whether $17B refinances existing obligations or adds to them"
+      ],
+      "sources": [
+        "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone",
+        "https://www.tipranks.com/news/anthropic-wants-to-buy-17-billion-worth-of-nvidia-ai-chips-on-credit-from-goldman-apollo-and-blackstone",
+        "https://www.newsmax.com/newsfront/anthropic-nvidia-chips/2026/12/16/id/1279780/",
+        "https://ceoworld.biz/2026/12/17/anthropic-nvidia-chip-financing-17-billion/"
+      ],
+      "category": "Anthropic",
+      "coverage_count": 1
+    },
+    {
+      "id": "replit-acquires-cline-dec2026",
+      "title": "Replit acquires Cline open-source coding agent in all-stock deal ~$110M (Dec 16 2026)",
+      "first_seen": "2026-12-17T12:06:11Z",
+      "last_updated": "2026-12-17T12:06:11Z",
+      "key_facts": [
+        "Dec 16 2026: Replit acquires Cline (open-source AI coding agent) in all-stock deal; The Information reports deal near Cline's $110M valuation; Replit's 4th and largest acquisition",
+        "Cline hosted service winds down: signups closed, Credits/ClinePass expire Jan 15 2027; open-source VS Code extension (Apache 2.0) remains available",
+        "Replit claims Cline has ~15M downloads, 100K+ daily users; Cline team joins Replit immediately to build out Cloud Agents for enterprise",
+        "Replit internal claim: Cline orchestration layer raised open-weight Terminal-Bench 2.1 from 77.5% to 88.8% (not independently verified)",
+        "Background: Replit CEO confirmed switch from Anthropic to OpenAI Oct 2026"
+      ],
+      "sources": [
+        "https://aiweekly.co/alerts/replit-buys-cline-in-all-stock-deal-near-110m-valuation",
+        "https://runtimewire.com/article/replit-buys-cline-in-a-stock-deal-reported-to-be-near-110-million",
+        "https://www.unite.ai/replit-acquires-cline-to-expand-enterprise-ai-deployment-options/",
+        "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498"
+      ],
+      "category": "Tools & Frameworks",
+      "coverage_count": 1
+    },
+    {
+      "id": "gemini-titanium-dec2026",
+      "title": "Google DeepMind Gemini Titanium: gated cybersecurity frontier model, 92.2% SEC-bench Pro (Dec 16 2026)",
+      "first_seen": "2026-12-17T12:06:11Z",
+      "last_updated": "2026-12-17T12:06:11Z",
+      "key_facts": [
+        "Dec 16 2026: Gemini Titanium announced; cybersecurity-only frontier model; restricted to vetted orgs via new Fairwind Beacon tier; $6/$30 per 1M input/output tokens (2x Gemini 4 Neon)",
+        "Google-claimed benchmarks: 92.2% SEC-bench Pro vs Gemini 4 Neon 90.5%, GPT-6.3 Astra 89.9%; no independent verification yet",
+        "Chrome security team used Titanium to find 140 unknown Chromium vulnerabilities \u2014 claimed 5x more than comparable models",
+        "Capabilities: vuln finding/exploitation, pen testing, patch writing, malware reverse engineering, SOC support, AI red-teaming; available through Google CodeMender in coming weeks",
+        "Not intended as general-purpose Gemini model per Raluca Ada Popa (Google security lead)"
+      ],
+      "sources": [
+        "https://www.neowin.net/news/google-unveils-gemini-titanium-its-most-powerful-ai-cybersecurity-model-yet/",
+        "https://cellcog.ai/blog/gemini-titanium/",
+        "https://tech-quire.com/articles/google-deepmind-gemini-titanium-cybersecurity/",
+        "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498"
+      ],
+      "category": "Model Releases",
+      "coverage_count": 1
     }
   ]
 }
