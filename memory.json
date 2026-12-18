@@ -505,7 +505,7 @@
       "id": "claude-code-mcp-improvements-may-2026",
       "title": "Claude Code MCP quality-of-life improvements (May 2026 relea",
       "first_seen": "2026-05-08",
-      "last_updated": "2026-12-16T12:02:00Z",
+      "last_updated": "2026-12-18T12:03:39Z",
       "key_facts": [
         "/mcp command now shows tool count per se",
         "Sept 2026: managedMcpServers managed setting \u2014 organizations provision HTTP/SSE MCP servers to all users automatically via enterprise managed config",
@@ -522,7 +522,8 @@
         "v2.1.345: fixed macOS/Linux bug where stopping a local MCP server could terminate unrelated process",
         "v2.1.346: fixed missed tool changes from MCP server that doesn't declare tools.listChanged until reconnect",
         "v2 runtime now on MCP TypeScript SDK 2.0, protocol revision 2026-07-28",
-        "v2.1.345 MCP event subscriptions opt-in beta (Dec 15 2026): MCP servers can push events to Claude Code; enable with CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1 on v2.1.345+; Pro/Max/Ultra; subject to change"
+        "v2.1.345 MCP event subscriptions opt-in beta (Dec 15 2026): MCP servers can push events to Claude Code; enable with CLAUDE_CODE_EXPERIMENTAL_MCP_EVENTS=1 on v2.1.345+; Pro/Max/Ultra; subject to change",
+        "v2.1.349 (Dec 16 2026): opt-in beta MCP event subscriptions (Pro/Max/Ultra); built-in Claude Platform plugin searching API docs"
       ],
       "sources": [
         "https://code.claude.com/docs/en/changelog",
@@ -530,10 +531,12 @@
         "https://www.gradually.ai/en/changelogs/claude-code/",
         "https://venturebeat.com/technology/mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when-they-connect-one",
         "https://dev.classmethod.jp/en/articles/20261203-cc-updates-v2-1-335/",
-        "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code"
+        "https://claude.com/changelog/mcp-event-subscriptions-in-claude-code",
+        "https://aiagentnews.io/stories/claude-code-v2-1-349-adds-mcp-event-subscriptions-and-a-built-in-claude-platform",
+        "https://dev.to/madebybrain/claude-code-mcp-events-an-agent-that-acts-while-you-are-away-55"
       ],
       "category": "Tools & Frameworks",
-      "coverage_count": 6
+      "coverage_count": 7
     },
     {
       "id": "microsoft-agent-framework-1-0",
@@ -12350,6 +12353,82 @@
         "https://dev.to/hiroki-ii-ai/ai-daily-digest-december-17-2026-deepmind-ships-gemini-titanium-replit-buys-cline-and-samsung-4498"
       ],
       "category": "Model Releases",
+      "coverage_count": 1
+    },
+    {
+      "id": "claude-quick-write-voice-tasks-dec2026",
+      "title": "Claude Quick Write dictation and voice-triggered tasks",
+      "first_seen": "2026-12-18T12:03:39Z",
+      "last_updated": "2026-12-18T12:03:39Z",
+      "key_facts": [
+        "Dec 17 2026 beta: dictation into apps/websites; voice-triggered document/spreadsheet tasks",
+        "Dictation 60 languages, voice mode 50 (one report)"
+      ],
+      "sources": [
+        "https://macrumors.com/2026/12/17/anthropic-claude-quick-write",
+        "https://qz.com/anthropic-claude-voice-quick-write-tasks-121726"
+      ],
+      "category": "Anthropic",
+      "coverage_count": 1
+    },
+    {
+      "id": "perplexity-for-engineering-dec2026",
+      "title": "Perplexity for Engineering coding agent",
+      "first_seen": "2026-12-18T12:03:39Z",
+      "last_updated": "2026-12-18T12:03:39Z",
+      "key_facts": [
+        "Rollout from Dec 17 2026 in Mac app and CLI for Pro/Max/self-serve Enterprise",
+        "Runs local, remote, cloud; mid-task model switching; concurrent agents"
+      ],
+      "sources": [
+        "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent"
+      ],
+      "category": "Tools & Frameworks",
+      "coverage_count": 1
+    },
+    {
+      "id": "gemini-live-duplex-1-dec2026",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "first_seen": "2026-12-18T12:03:39Z",
+      "last_updated": "2026-12-18T12:03:39Z",
+      "key_facts": [
+        "Announced Dec 16 2026 realtime audio/video dialogue models",
+        "Duplex 1 described as first full-duplex Google model (aggregator report)"
+      ],
+      "sources": [
+        "https://dentro.de/ai/news/"
+      ],
+      "category": "Model Releases",
+      "coverage_count": 1
+    },
+    {
+      "id": "embeddinggemma-biomedicine-dec2026",
+      "title": "EmbeddingGemma for Biomedicine",
+      "first_seen": "2026-12-18T12:03:39Z",
+      "last_updated": "2026-12-18T12:03:39Z",
+      "key_facts": [
+        "Released Dec 17 2026; open model for medical images, clinical notes, single-cell gene data",
+        "Reported to top baselines on 32 of 33 tests (vendor-reported)"
+      ],
+      "sources": [
+        "https://fourweekmba.com/ai-googles-open-medical-ai-tops-baselines-on-32-of-33-tests"
+      ],
+      "category": "Model Releases",
+      "coverage_count": 1
+    },
+    {
+      "id": "muddlebench-clarification-dec2026",
+      "title": "MuddleBench: agents and clarification",
+      "first_seen": "2026-12-18T12:03:39Z",
+      "last_updated": "2026-12-18T12:03:39Z",
+      "key_facts": [
+        "arXiv 2612.05041; 5,383 items, 14 open-weight models",
+        "Agents often act without asking when information is missing"
+      ],
+      "sources": [
+        "https://arxiv.org/abs/2612.05041"
+      ],
+      "category": "Research & Technical",
       "coverage_count": 1
     }
   ]
