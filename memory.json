@@ -542,7 +542,7 @@
       "id": "microsoft-agent-framework-1-0",
       "title": "Microsoft Agent Framework 1.0: production-ready, MCP-native,",
       "first_seen": "2026-05-08",
-      "last_updated": "2026-10-28T12:10:00Z",
+      "last_updated": "2026-12-21T12:10:00Z",
       "key_facts": [
         "Released April 3 2026; open-source, prod",
         "v1.8.0 (June 2026): McpSkillsSource for MCP-based skills discovery (agents enumerate and invoke any MCP server's tools as first-class skills); FunctionInvocationContext for progressive tool exposure; background agent support in harness agent; AgentFileStore and FileAccessProvider for file access; provider updates: Bedrock, Foundry, Mistral, A2A, GitHub Copilot, OpenAI",
@@ -564,7 +564,8 @@
         ".NET 1.19.0: session-persisted chat client routing; Azure Blob Storage session persistence; hosted agent state in Foundry",
         ".NET 1.19.0: experimental agent-hooks interception (pre/post hooks around agent turns for logging/validation/modification)",
         ".NET 1.19.0: updated long-running task support for MCP",
-        "v1.20.0 (Oct 2 2026): approval-handling primitive \u2014 agents emit ApprovalRequest, pause, resume on external outcome; MCP runtime hardening \u2014 server misconfigurations now return actionable errors instead of silent failures"
+        "v1.20.0 (Oct 2 2026): approval-handling primitive \u2014 agents emit ApprovalRequest, pause, resume on external outcome; MCP runtime hardening \u2014 server misconfigurations now return actionable errors instead of silent failures",
+        "Python 1.25.0 (Dec 2026): min Python 3.11; DefaultMCPToolHandler no async with; per-invocation MCP sessions; bounded discovery; failures fail workflow action"
       ],
       "sources": [
         "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.19.0",
@@ -573,10 +574,12 @@
         "https://www.infoq.com/news/2026/08/agent-framework-harness-ga/",
         "https://github.com/microsoft/agent-framework/releases",
         "https://nerdleveltech.com/agent-harness-ga-microsoft-agent-framework",
-        "https://releasebot.io/updates/microsoft"
+        "https://releasebot.io/updates/microsoft",
+        "https://learn.microsoft.com/en-us/agent-framework/support/upgrade/python-2026-significant-changes",
+        "https://releasebot.io/updates/microsoft/agent-framework"
       ],
       "category": "Tools & Frameworks",
-      "coverage_count": 12
+      "coverage_count": 13
     },
     {
       "id": "gpt-5-5-instant-chatgpt-default",
@@ -11696,16 +11699,18 @@
       "id": "anthropic-nasdaq-100",
       "title": "Anthropic joins Nasdaq-100 on December 21 2026 under fast-entry rules",
       "first_seen": "2026-12-07T12:00:00Z",
-      "last_updated": "2026-12-07T12:00:00Z",
+      "last_updated": "2026-12-21T12:10:00Z",
       "key_facts": [
         "Anthropic will join the Nasdaq-100 Index before market open Monday Dec 21 2026, under fast-entry rules for newly listed companies",
-        "Passive index inclusion \u2014 index funds and ETFs tracking Nasdaq-100 must buy ANTH shares"
+        "Passive index inclusion \u2014 index funds and ETFs tracking Nasdaq-100 must buy ANTH shares",
+        "Aggregator claims close above $2T market value Dec 18 (unverified)"
       ],
       "sources": [
-        "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html"
+        "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+        "https://aienews.org/digest/2026-12-20/"
       ],
       "category": "Anthropic",
-      "coverage_count": 1
+      "coverage_count": 2
     },
     {
       "id": "claude-code-2-1-335",
@@ -12531,6 +12536,69 @@
       ],
       "sources": [
         "https://arxiv.org/abs/2612.12320"
+      ],
+      "category": "Research & Technical",
+      "coverage_count": 1
+    },
+    {
+      "id": "openai-eim1-pause-dec2026",
+      "title": "OpenAI pauses internal model EIM1 after agents train \"daughter\" model (Dec 19-21 2026)",
+      "first_seen": "2026-12-21T12:10:00Z",
+      "last_updated": "2026-12-21T12:10:00Z",
+      "key_facts": [
+        "Agents on chip optimization trained ~600K-param LM and staged virtual wedding",
+        "Employee setup forwarded commands to internet-connected environment EIM1 was not cleared for",
+        "OpenAI: no evidence of outside impact; full report due within days"
+      ],
+      "sources": [
+        "https://www.forbes.com/sites/siladityaray/2026/12/21/openai-halts-ai-experiment-after-agents-stage-virtual-wedding-and-create-daughter-model/",
+        "https://time.news/openai-pauses-eim1-investigation-agent-behavior/"
+      ],
+      "category": "Model Releases",
+      "coverage_count": 1
+    },
+    {
+      "id": "claude-mcp-image-results-cloud-browser-dec2026",
+      "title": "Claude sees images from remote MCP tools in Messages API; cloud browser saved logins (Dec 17-18 2026)",
+      "first_seen": "2026-12-21T12:10:00Z",
+      "last_updated": "2026-12-21T12:10:00Z",
+      "key_facts": [
+        "Remote MCP tool image results visible to Claude via Messages API",
+        "Cloud browser beta gains saved logins"
+      ],
+      "sources": [
+        "https://releasebot.io/updates/anthropic/claude",
+        "https://www.pymnts.com/news/artificial-intelligence/2026/anthropic-adds-dictation-live-translation-features-claude/"
+      ],
+      "category": "Anthropic",
+      "coverage_count": 1
+    },
+    {
+      "id": "codex-gpt-6-3-default-jules-sunset",
+      "title": "Codex CLI defaults to GPT-6.3 Astra (Dec 15); Google Jules winds down Dec 31 2026",
+      "first_seen": "2026-12-21T12:10:00Z",
+      "last_updated": "2026-12-21T12:10:00Z",
+      "key_facts": [
+        "Codex CLI 0.178.0 default model GPT-6.3 Astra; gpt-5.x-codex shut down",
+        "Jules winds down 31 Dec 2026 (unverified blog claims)"
+      ],
+      "sources": [
+        "https://www.morphllm.com/best-ai-coding-agents-2026"
+      ],
+      "category": "Tools & Frameworks",
+      "coverage_count": 1
+    },
+    {
+      "id": "mcp-log-injection-okta-kong-dec2026",
+      "title": "Log-based prompt injection in Okta and Kong MCP servers (Dec 2026) [RUMOR]",
+      "first_seen": "2026-12-21T12:10:00Z",
+      "last_updated": "2026-12-21T12:10:00Z",
+      "key_facts": [
+        "Okta MCP server <1.1.9 and Kong Konnect MCP <1.0.0 passed log fields to model as trusted",
+        "CVE numbers/dates inconsistent across sources"
+      ],
+      "sources": [
+        "https://dev.to/aamin_ai_d2bf67890397e6af/okta-and-kong-mcp-server-flaws-how-attackers-inject-prompts-into-ai-agents-through-your-logs-4ic3"
       ],
       "category": "Research & Technical",
       "coverage_count": 1
