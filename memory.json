@@ -12748,6 +12748,22 @@
       ],
       "category": "Tools & Frameworks",
       "coverage_count": 1
+    },
+    {
+      "id": "apple-ios-27-3-1-mobilebackup-zero-day",
+      "title": "Apple iOS 27.3.1 patches exploited MobileBackup zero-day (CVE-2026-145459) with OpenAI/Anthropic researcher credits",
+      "first_seen": "2026-12-27T12:05:00Z",
+      "last_updated": "2026-12-27T12:05:00Z",
+      "key_facts": [
+        "CVE-2026-145459 MobileBackup flaw exploited in targeted attacks; credited to OpenAI's Maddie Stone and Citizen Lab",
+        "Stone said GPT-6.2 Cyber assisted; separate BoringSSL fix CVE-2026-114015 credits OpenAI Codex Security and Anthropic Research"
+      ],
+      "sources": [
+        "https://bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks",
+        "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/"
+      ],
+      "category": "Wildcard",
+      "coverage_count": 1
     }
   ]
 }
