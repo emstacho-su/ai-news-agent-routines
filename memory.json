@@ -12764,6 +12764,22 @@
       ],
       "category": "Wildcard",
       "coverage_count": 1
+    },
+    {
+      "id": "interoperable-context-initiative",
+      "title": "Interoperable Context: Nvidia, Microsoft, OpenAI, Notion portable agent context initiative (Dec 7 2026)",
+      "first_seen": "2026-12-28T12:03:36Z",
+      "last_updated": "2026-12-28T12:03:36Z",
+      "key_facts": [
+        "Announced Dec 7 2026 as a public letter; no formal spec, governance, or timeline",
+        "Targets reusable skills/instructions/documents across agents; Anthropic not a member"
+      ],
+      "sources": [
+        "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+        "https://itpro.com/artificial-intelligence/agentic-ai/nvidia-openai-and-microsoft-team-up-on-agent-interoperability-consortium"
+      ],
+      "category": "Tools & Frameworks",
+      "coverage_count": 1
     }
   ]
 }
