@@ -12780,6 +12780,36 @@
       ],
       "category": "Tools & Frameworks",
       "coverage_count": 1
+    },
+    {
+      "id": "claude-code-vscode-redesign-sandbox-repos",
+      "title": "Claude Code VS Code redesign (Dec 15) and sandbox.allowNewRepositories (Dec 11)",
+      "first_seen": "2026-12-29T12:05:00Z",
+      "last_updated": "2026-12-29T12:05:00Z",
+      "key_facts": [
+        "VS Code extension new look Dec 15; plan tab follows claudeCode.transcriptWidth Dec 16",
+        "sandbox.allowNewRepositories lets sandboxed commands create/clone git repos on macOS"
+      ],
+      "sources": [
+        "https://claude.com/changelog/also-shipped-december-14-2026",
+        "https://code.claude.com/docs/en/changelog"
+      ],
+      "category": "Tools & Frameworks",
+      "coverage_count": 1
+    },
+    {
+      "id": "openai-seven-unpublished-models-dec2026",
+      "title": "OpenAI research acceleration update: seven unpublished internal models (Dec 23 2026) [RUMOR]",
+      "first_seen": "2026-12-29T12:05:00Z",
+      "last_updated": "2026-12-29T12:05:00Z",
+      "key_facts": [
+        "Secondary report only; 22-point capability metric gain in 2026 vs 9 in 2025 (self-reported)"
+      ],
+      "sources": [
+        "https://cryptobriefing.com/openai-seven-unpublished-internal-models/"
+      ],
+      "category": "Wildcard",
+      "coverage_count": 1
     }
   ]
 }
