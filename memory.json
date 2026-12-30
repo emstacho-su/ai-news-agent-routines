@@ -12810,6 +12810,35 @@
       ],
       "category": "Wildcard",
       "coverage_count": 1
+    },
+    {
+      "id": "claude-code-2-1-355",
+      "title": "Claude Code 2.1.355",
+      "first_seen": "2026-12-30T12:03:33Z",
+      "last_updated": "2026-12-30T12:03:33Z",
+      "key_facts": [
+        "Bug fixes and reliability release per Havoptic tracker; not confirmed in official changelog"
+      ],
+      "sources": [
+        "https://www.havoptic.com/r/claude-code-2.1.355"
+      ],
+      "category": "Tools & Frameworks",
+      "coverage_count": 1
+    },
+    {
+      "id": "vllm-0-36-0",
+      "title": "vLLM v0.36.0",
+      "first_seen": "2026-12-30T12:03:33Z",
+      "last_updated": "2026-12-30T12:03:33Z",
+      "key_facts": [
+        "Qwen4 MoE support on NVIDIA, ROCm, Intel XPU",
+        "Rust frontend adds Anthropic-style /v1/messages endpoints"
+      ],
+      "sources": [
+        "https://buttondown.com/ai-tldr/archive/aitldr-daily-digest-december-26-2026/"
+      ],
+      "category": "Tools & Frameworks",
+      "coverage_count": 1
     }
   ]
 }
