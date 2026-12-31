@@ -12839,6 +12839,20 @@
       ],
       "category": "Tools & Frameworks",
       "coverage_count": 1
+    },
+    {
+      "id": "claude-code-2-1-356",
+      "title": "Claude Code v2.1.356",
+      "first_seen": "2026-12-31T12:05:00Z",
+      "last_updated": "2026-12-31T12:05:00Z",
+      "key_facts": [
+        "Listed by Havoptic tracker one day after v2.1.355; bug fixes and reliability only; not confirmed in official changelog"
+      ],
+      "sources": [
+        "https://www.havoptic.com/r/claude-code-2.1.356"
+      ],
+      "category": "Anthropic",
+      "coverage_count": 1
     }
   ]
 }
