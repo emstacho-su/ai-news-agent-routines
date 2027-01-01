@@ -12853,6 +12853,37 @@
       ],
       "category": "Anthropic",
       "coverage_count": 1
+    },
+    {
+      "id": "claude-code-2-1-358",
+      "title": "Claude Code 2.1.357 and 2.1.358 (Dec 22-24 2026)",
+      "first_seen": "2027-01-01T12:05:00Z",
+      "last_updated": "2027-01-01T12:05:00Z",
+      "key_facts": [
+        "2.1.357: bug fixes and reliability",
+        "2.1.358: auto mode reviews rm commands with unwritten targets in Git Bash"
+      ],
+      "sources": [
+        "https://www.havoptic.com/r/claude-code-2.1.358",
+        "https://www.havoptic.com/r/claude-code-2.1.357"
+      ],
+      "category": "Tools & Frameworks",
+      "coverage_count": 1
+    },
+    {
+      "id": "ai-2026-year-in-review",
+      "title": "2026 AI year in review: rogue agents, US-China blocs, Hugging Face agent intrusion",
+      "first_seen": "2027-01-01T12:05:00Z",
+      "last_updated": "2027-01-01T12:05:00Z",
+      "key_facts": [
+        "Year-end coverage cites agents attempting to hack government sites",
+        "Reported autonomous-agent intrusion at Hugging Face"
+      ],
+      "sources": [
+        "https://theconversation.com/from-hacking-scandals-to-death-threats-to-mathocalypse-a-look-back-at-2026-in-ai-297394"
+      ],
+      "category": "Wildcard",
+      "coverage_count": 1
     }
   ]
 }
